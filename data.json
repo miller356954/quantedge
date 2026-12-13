@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T06:26:17.040257Z",
+  "last_updated": "2026-12-13T04:59:25.380438Z",
   "sectors": {
     "Semiconductors": [
       "NVDA",
@@ -78,7 +78,7 @@
       "52w_high": 243.37,
       "52w_low": 123.88,
       "pe_ratio": 7.6587,
-      "iv": 48.8,
+      "iv": 60.2,
       "beta": 2.318
     },
     "AMD": {
@@ -94,7 +94,7 @@
       "52w_high": 658.52,
       "52w_low": 188.22,
       "pe_ratio": 23.8712,
-      "iv": 61.3,
+      "iv": 75.0,
       "beta": 2.573
     },
     "INTC": {
@@ -110,7 +110,7 @@
       "52w_high": 142.35,
       "52w_low": 34.95,
       "pe_ratio": 30.5079,
-      "iv": 80.5,
+      "iv": 86.9,
       "beta": 2.437
     },
     "TSM": {
@@ -126,7 +126,7 @@
       "52w_high": 487.47,
       "52w_low": 275.08,
       "pe_ratio": 14.1348,
-      "iv": 54.7,
+      "iv": 59.1,
       "beta": 1.236
     },
     "ASML": {
@@ -142,7 +142,7 @@
       "52w_high": 1999.96,
       "52w_low": 1010.01,
       "pe_ratio": 20.5128,
-      "iv": 52.3,
+      "iv": 56.5,
       "beta": 1.367
     },
     "AVGO": {
@@ -158,7 +158,7 @@
       "52w_high": 495.0,
       "52w_low": 278.0,
       "pe_ratio": 11.4165,
-      "iv": 51.2,
+      "iv": 60.8,
       "beta": 1.503
     },
     "MU": {
@@ -174,7 +174,7 @@
       "52w_high": 1255.0,
       "52w_low": 221.69,
       "pe_ratio": 3.717,
-      "iv": 59.2,
+      "iv": 72.5,
       "beta": 2.46
     },
     "QCOM": {
@@ -190,7 +190,7 @@
       "52w_high": 259.92,
       "52w_low": 121.99,
       "pe_ratio": 12.8181,
-      "iv": 59.4,
+      "iv": 64.1,
       "beta": 1.728
     },
     "AMAT": {
@@ -206,7 +206,7 @@
       "52w_high": 739.67,
       "52w_low": 246.92,
       "pe_ratio": 12.4263,
-      "iv": 80.7,
+      "iv": 87.2,
       "beta": 1.711
     },
     "LRCX": {
@@ -222,7 +222,7 @@
       "52w_high": 438.5,
       "52w_low": 153.6,
       "pe_ratio": 14.8681,
-      "iv": 82.2,
+      "iv": 88.8,
       "beta": 2.052
     },
     "MSFT": {
@@ -238,7 +238,7 @@
       "52w_high": 559.15,
       "52w_low": 349.2,
       "pe_ratio": 18.1572,
-      "iv": 29.5,
+      "iv": 36.1,
       "beta": 1.057
     },
     "GOOGL": {
@@ -254,7 +254,7 @@
       "52w_high": 408.61,
       "52w_low": 262.07,
       "pe_ratio": 17.4496,
-      "iv": 32.0,
+      "iv": 39.2,
       "beta": 1.197
     },
     "META": {
@@ -270,7 +270,7 @@
       "52w_high": 779.82,
       "52w_low": 520.26,
       "pe_ratio": 19.3301,
-      "iv": 33.9,
+      "iv": 41.5,
       "beta": 1.258
     },
     "AMZN": {
@@ -286,7 +286,7 @@
       "52w_high": 287.2,
       "52w_low": 196.0,
       "pe_ratio": 23.0886,
-      "iv": 27.8,
+      "iv": 34.0,
       "beta": 1.46
     },
     "ORCL": {
@@ -302,7 +302,7 @@
       "52w_high": 250.25,
       "52w_low": 92.27,
       "pe_ratio": 8.8026,
-      "iv": 138.3,
+      "iv": 149.4,
       "beta": 1.813
     },
     "PLTR": {
@@ -318,7 +318,7 @@
       "52w_high": 212.94,
       "52w_low": 106.37,
       "pe_ratio": 70.6629,
-      "iv": 58.5,
+      "iv": 63.1,
       "beta": 1.637
     },
     "SOUN": {
@@ -334,7 +334,7 @@
       "52w_high": 12.31,
       "52w_low": 2.38,
       "pe_ratio": -40.8969,
-      "iv": 78.1,
+      "iv": 84.4,
       "beta": 3.051
     },
     "SMCI": {
@@ -350,7 +350,7 @@
       "52w_high": 51.4,
       "52w_low": 19.48,
       "pe_ratio": 3.1072,
-      "iv": 93.8,
+      "iv": 101.2,
       "beta": 2.27
     },
     "IONQ": {
@@ -366,7 +366,7 @@
       "52w_high": 73.65,
       "52w_low": 20.28,
       "pe_ratio": -20.4118,
-      "iv": 97.5,
+      "iv": 105.3,
       "beta": 3.424
     },
     "RGTI": {
@@ -382,7 +382,7 @@
       "52w_high": 28.06,
       "52w_low": 6.87,
       "pe_ratio": -46.895,
-      "iv": 106.2,
+      "iv": 114.5,
       "beta": 2.229
     },
     "QUBT": {
@@ -398,7 +398,7 @@
       "52w_high": 14.45,
       "52w_low": 3.98,
       "pe_ratio": -17.8042,
-      "iv": 82.4,
+      "iv": 89.1,
       "beta": 3.979
     },
     "IBM": {
@@ -414,7 +414,7 @@
       "52w_high": 332.46,
       "52w_low": 199.19,
       "pe_ratio": 20.7882,
-      "iv": 49.7,
+      "iv": 53.6,
       "beta": 0.777
     },
     "QBTS": {
@@ -430,7 +430,7 @@
       "52w_high": 32.39,
       "52w_low": 6.075,
       "pe_ratio": -22.0285,
-      "iv": 118.8,
+      "iv": 128.5,
       "beta": 2.414
     },
     "ARQQ": {
@@ -446,7 +446,7 @@
       "52w_high": 30.98,
       "52w_low": 8.91,
       "pe_ratio": -15.3113,
-      "iv": 168.9,
+      "iv": 182.4,
       "beta": 2.959
     },
     "SOXX": {
@@ -462,7 +462,7 @@
       "52w_high": 218.65,
       "52w_low": 94.81,
       "pe_ratio": 23.1112,
-      "iv": 65.9,
+      "iv": 71.2,
       "beta": null
     },
     "SMH": {
@@ -478,7 +478,7 @@
       "52w_high": 671.83,
       "52w_low": 338.06,
       "pe_ratio": 23.056,
-      "iv": 56.5,
+      "iv": 54.9,
       "beta": null
     },
     "AIQ": {
@@ -494,7 +494,7 @@
       "52w_high": 70.26,
       "52w_low": 44.46,
       "pe_ratio": 21.784,
-      "iv": 50.0,
+      "iv": 54.0,
       "beta": null
     },
     "QTUM": {
@@ -510,7 +510,7 @@
       "52w_high": 170.0,
       "52w_low": 101.41,
       "pe_ratio": 22.6917,
-      "iv": 64.6,
+      "iv": 69.8,
       "beta": null
     }
   },
@@ -523,7 +523,7 @@
       "call_oi": 152583,
       "put_oi": 68263,
       "pcr": 0.489,
-      "iv": 48.8
+      "iv": 60.2
     },
     {
       "ticker": "AMD",
@@ -533,7 +533,7 @@
       "call_oi": 9200,
       "put_oi": 8646,
       "pcr": 0.659,
-      "iv": 61.3
+      "iv": 75.0
     },
     {
       "ticker": "INTC",
@@ -543,7 +543,7 @@
       "call_oi": 795963,
       "put_oi": 569571,
       "pcr": 1.032,
-      "iv": 80.5
+      "iv": 86.9
     },
     {
       "ticker": "TSM",
@@ -553,7 +553,7 @@
       "call_oi": 174268,
       "put_oi": 198906,
       "pcr": 0.983,
-      "iv": 54.7
+      "iv": 59.1
     },
     {
       "ticker": "ASML",
@@ -563,7 +563,7 @@
       "call_oi": 28638,
       "put_oi": 27799,
       "pcr": 1.264,
-      "iv": 52.3
+      "iv": 56.5
     },
     {
       "ticker": "AVGO",
@@ -573,7 +573,7 @@
       "call_oi": 9863,
       "put_oi": 8441,
       "pcr": 0.553,
-      "iv": 51.2
+      "iv": 60.8
     },
     {
       "ticker": "MU",
@@ -583,7 +583,7 @@
       "call_oi": 26512,
       "put_oi": 19163,
       "pcr": 0.661,
-      "iv": 59.2
+      "iv": 72.5
     },
     {
       "ticker": "QCOM",
@@ -593,7 +593,7 @@
       "call_oi": 96604,
       "put_oi": 63990,
       "pcr": 1.677,
-      "iv": 59.4
+      "iv": 64.1
     },
     {
       "ticker": "AMAT",
@@ -603,7 +603,7 @@
       "call_oi": 47877,
       "put_oi": 51503,
       "pcr": 1.921,
-      "iv": 80.7
+      "iv": 87.2
     },
     {
       "ticker": "LRCX",
@@ -613,7 +613,7 @@
       "call_oi": 72574,
       "put_oi": 87302,
       "pcr": 1.157,
-      "iv": 82.2
+      "iv": 88.8
     },
     {
       "ticker": "MSFT",
@@ -623,7 +623,7 @@
       "call_oi": 6165,
       "put_oi": 4739,
       "pcr": 0.653,
-      "iv": 29.5
+      "iv": 36.1
     },
     {
       "ticker": "GOOGL",
@@ -633,7 +633,7 @@
       "call_oi": 5420,
       "put_oi": 2936,
       "pcr": 0.453,
-      "iv": 32.0
+      "iv": 39.2
     },
     {
       "ticker": "META",
@@ -643,7 +643,7 @@
       "call_oi": 7366,
       "put_oi": 4959,
       "pcr": 0.537,
-      "iv": 33.9
+      "iv": 41.5
     },
     {
       "ticker": "AMZN",
@@ -653,7 +653,7 @@
       "call_oi": 6793,
       "put_oi": 8215,
       "pcr": 0.836,
-      "iv": 27.8
+      "iv": 34.0
     },
     {
       "ticker": "ORCL",
@@ -663,7 +663,7 @@
       "call_oi": 501733,
       "put_oi": 312742,
       "pcr": 1.012,
-      "iv": 138.3
+      "iv": 149.4
     },
     {
       "ticker": "PLTR",
@@ -673,7 +673,7 @@
       "call_oi": 267140,
       "put_oi": 281957,
       "pcr": 0.405,
-      "iv": 58.5
+      "iv": 63.1
     },
     {
       "ticker": "SOUN",
@@ -683,7 +683,7 @@
       "call_oi": 37836,
       "put_oi": 21875,
       "pcr": 0.393,
-      "iv": 78.1
+      "iv": 84.4
     },
     {
       "ticker": "SMCI",
@@ -693,7 +693,7 @@
       "call_oi": 239385,
       "put_oi": 173788,
       "pcr": 0.302,
-      "iv": 93.8
+      "iv": 101.2
     },
     {
       "ticker": "IONQ",
@@ -703,7 +703,7 @@
       "call_oi": 81737,
       "put_oi": 61297,
       "pcr": 1.99,
-      "iv": 97.5
+      "iv": 105.3
     },
     {
       "ticker": "RGTI",
@@ -713,7 +713,7 @@
       "call_oi": 62199,
       "put_oi": 50802,
       "pcr": 1.248,
-      "iv": 106.2
+      "iv": 114.5
     },
     {
       "ticker": "QUBT",
@@ -723,7 +723,7 @@
       "call_oi": 75648,
       "put_oi": 54096,
       "pcr": 0.127,
-      "iv": 82.4
+      "iv": 89.1
     },
     {
       "ticker": "IBM",
@@ -733,7 +733,7 @@
       "call_oi": 57166,
       "put_oi": 39966,
       "pcr": 0.751,
-      "iv": 49.7
+      "iv": 53.6
     },
     {
       "ticker": "QBTS",
@@ -743,7 +743,7 @@
       "call_oi": 21887,
       "put_oi": 21080,
       "pcr": 0.518,
-      "iv": 118.8
+      "iv": 128.5
     },
     {
       "ticker": "ARQQ",
@@ -753,7 +753,7 @@
       "call_oi": 7495,
       "put_oi": 5953,
       "pcr": 0.932,
-      "iv": 168.9
+      "iv": 182.4
     },
     {
       "ticker": "SOXX",
@@ -763,7 +763,7 @@
       "call_oi": 341877,
       "put_oi": 247556,
       "pcr": 1.621,
-      "iv": 65.9
+      "iv": 71.2
     },
     {
       "ticker": "SMH",
@@ -773,7 +773,7 @@
       "call_oi": 8243,
       "put_oi": 32384,
       "pcr": 2.007,
-      "iv": 56.5
+      "iv": 54.9
     },
     {
       "ticker": "AIQ",
@@ -783,7 +783,7 @@
       "call_oi": 2188,
       "put_oi": 994,
       "pcr": 1.623,
-      "iv": 50.0
+      "iv": 54.0
     },
     {
       "ticker": "QTUM",
@@ -793,7 +793,7 @@
       "call_oi": 5999,
       "put_oi": 5616,
       "pcr": 2.467,
-      "iv": 64.6
+      "iv": 69.8
     }
   ],
   "unusual_activity": [
@@ -805,7 +805,7 @@
       "volume": 26281,
       "oi": 28,
       "ratio": 938.61,
-      "iv": 124.8,
+      "iv": 139.5,
       "last": 0.06,
       "bid": 0.0,
       "ask": 0.27,
@@ -819,7 +819,7 @@
       "volume": 5742,
       "oi": 7,
       "ratio": 820.29,
-      "iv": 186.1,
+      "iv": 201.0,
       "last": 72.85,
       "bid": 82.6,
       "ask": 85.3,
@@ -833,7 +833,7 @@
       "volume": 2588,
       "oi": 4,
       "ratio": 647.0,
-      "iv": 33.3,
+      "iv": 40.8,
       "last": 3.85,
       "bid": 3.7,
       "ask": 3.95,
@@ -847,7 +847,7 @@
       "volume": 3364,
       "oi": 6,
       "ratio": 560.67,
-      "iv": 35.8,
+      "iv": 43.8,
       "last": 5.6,
       "bid": 5.45,
       "ask": 5.65,
@@ -861,7 +861,7 @@
       "volume": 3256,
       "oi": 6,
       "ratio": 542.67,
-      "iv": 31.3,
+      "iv": 38.3,
       "last": 0.86,
       "bid": 0.85,
       "ask": 0.93,
@@ -875,7 +875,7 @@
       "volume": 319,
       "oi": 1,
       "ratio": 319.0,
-      "iv": 39.2,
+      "iv": 43.8,
       "last": 5.7,
       "bid": 5.1,
       "ask": 5.8,
@@ -889,7 +889,7 @@
       "volume": 305,
       "oi": 1,
       "ratio": 305.0,
-      "iv": 335.2,
+      "iv": 361.9,
       "last": 224.5,
       "bid": 219.7,
       "ask": 222.75,
@@ -903,7 +903,7 @@
       "volume": 264,
       "oi": 1,
       "ratio": 264.0,
-      "iv": 53.3,
+      "iv": 51.8,
       "last": 7.28,
       "bid": 3.6,
       "ask": 8.2,
@@ -917,7 +917,7 @@
       "volume": 483,
       "oi": 2,
       "ratio": 241.5,
-      "iv": 138.5,
+      "iv": 149.5,
       "last": 53.05,
       "bid": 40.0,
       "ask": 42.55,
@@ -931,7 +931,7 @@
       "volume": 1200,
       "oi": 5,
       "ratio": 240.0,
-      "iv": 105.6,
+      "iv": 114.1,
       "last": 49.0,
       "bid": 34.35,
       "ask": 37.55,
@@ -945,7 +945,7 @@
       "volume": 612,
       "oi": 3,
       "ratio": 204.0,
-      "iv": 50.8,
+      "iv": 59.1,
       "last": 6.5,
       "bid": 6.7,
       "ask": 7.35,
@@ -959,7 +959,7 @@
       "volume": 513,
       "oi": 3,
       "ratio": 171.0,
-      "iv": 168.3,
+      "iv": 181.7,
       "last": 62.9,
       "bid": 72.45,
       "ask": 75.2,
@@ -973,7 +973,7 @@
       "volume": 458,
       "oi": 3,
       "ratio": 152.67,
-      "iv": 38.5,
+      "iv": 47.1,
       "last": 0.11,
       "bid": 0.0,
       "ask": 0.13,
@@ -987,7 +987,7 @@
       "volume": 2970,
       "oi": 22,
       "ratio": 135.0,
-      "iv": 30.2,
+      "iv": 37.0,
       "last": 1.74,
       "bid": 1.45,
       "ask": 1.97,
@@ -1001,7 +1001,7 @@
       "volume": 3826,
       "oi": 30,
       "ratio": 127.53,
-      "iv": 29.1,
+      "iv": 35.7,
       "last": 0.83,
       "bid": 0.82,
       "ask": 0.86,
@@ -1015,7 +1015,7 @@
       "volume": 590,
       "oi": 5,
       "ratio": 118.0,
-      "iv": 187.9,
+      "iv": 202.9,
       "last": 155.6,
       "bid": 149.5,
       "ask": 152.85,
@@ -1029,7 +1029,7 @@
       "volume": 7345,
       "oi": 64,
       "ratio": 114.77,
-      "iv": 32.0,
+      "iv": 39.2,
       "last": 2.55,
       "bid": 2.27,
       "ask": 2.58,
@@ -1043,7 +1043,7 @@
       "volume": 335,
       "oi": 3,
       "ratio": 111.67,
-      "iv": 86.3,
+      "iv": 105.9,
       "last": 0.14,
       "bid": 0.01,
       "ask": 0.14,
@@ -1057,7 +1057,7 @@
       "volume": 18627,
       "oi": 169,
       "ratio": 110.22,
-      "iv": 159.4,
+      "iv": 193.8,
       "last": 0.01,
       "bid": 0.0,
       "ask": 0.02,
@@ -1071,7 +1071,7 @@
       "volume": 610,
       "oi": 6,
       "ratio": 101.67,
-      "iv": 44.3,
+      "iv": 50.2,
       "last": 1.12,
       "bid": 0.79,
       "ask": 1.39,
@@ -1085,7 +1085,7 @@
       "volume": 400,
       "oi": 4,
       "ratio": 100.0,
-      "iv": 165.6,
+      "iv": 185.2,
       "last": 0.04,
       "bid": 0.0,
       "ask": 0.21,
@@ -1099,7 +1099,7 @@
       "volume": 1076,
       "oi": 11,
       "ratio": 97.82,
-      "iv": 36.1,
+      "iv": 44.2,
       "last": 4.05,
       "bid": 3.9,
       "ask": 4.05,
@@ -1113,7 +1113,7 @@
       "volume": 1357,
       "oi": 16,
       "ratio": 84.81,
-      "iv": 34.4,
+      "iv": 42.2,
       "last": 0.18,
       "bid": 0.17,
       "ask": 0.26,
@@ -1127,7 +1127,7 @@
       "volume": 1675,
       "oi": 20,
       "ratio": 83.75,
-      "iv": 53.5,
+      "iv": 55.7,
       "last": 2.3,
       "bid": 1.35,
       "ask": 2.45,
@@ -1141,7 +1141,7 @@
       "volume": 660,
       "oi": 8,
       "ratio": 82.5,
-      "iv": 51.7,
+      "iv": 63.3,
       "last": 2.85,
       "bid": 2.96,
       "ask": 3.35,
@@ -1155,7 +1155,7 @@
       "volume": 325,
       "oi": 4,
       "ratio": 81.25,
-      "iv": 213.7,
+      "iv": 230.9,
       "last": 174.65,
       "bid": 169.45,
       "ask": 172.8,
@@ -1169,7 +1169,7 @@
       "volume": 549,
       "oi": 7,
       "ratio": 78.43,
-      "iv": 47.9,
+      "iv": 53.0,
       "last": 1.5,
       "bid": 1.42,
       "ask": 1.54,
@@ -1183,7 +1183,7 @@
       "volume": 1218,
       "oi": 16,
       "ratio": 76.12,
-      "iv": 35.6,
+      "iv": 43.6,
       "last": 5.5,
       "bid": 5.25,
       "ask": 5.7,
@@ -1197,7 +1197,7 @@
       "volume": 7496,
       "oi": 100,
       "ratio": 74.96,
-      "iv": 68.0,
+      "iv": 83.2,
       "last": 0.07,
       "bid": 0.06,
       "ask": 0.08,
@@ -1211,7 +1211,7 @@
       "volume": 932,
       "oi": 14,
       "ratio": 66.57,
-      "iv": 40.6,
+      "iv": 45.4,
       "last": 4.46,
       "bid": 4.25,
       "ask": 4.55,
@@ -1225,7 +1225,7 @@
       "volume": 263,
       "oi": 4,
       "ratio": 65.75,
-      "iv": 117.8,
+      "iv": 131.7,
       "last": 138.33,
       "bid": 134.75,
       "ask": 145.0,
@@ -1239,7 +1239,7 @@
       "volume": 1008,
       "oi": 16,
       "ratio": 63.0,
-      "iv": 84.3,
+      "iv": 94.2,
       "last": 0.28,
       "bid": 0.01,
       "ask": 0.61,
@@ -1253,7 +1253,7 @@
       "volume": 249,
       "oi": 4,
       "ratio": 62.25,
-      "iv": 45.8,
+      "iv": 51.2,
       "last": 10.45,
       "bid": 9.8,
       "ask": 11.25,
@@ -1267,7 +1267,7 @@
       "volume": 912,
       "oi": 15,
       "ratio": 60.8,
-      "iv": 40.8,
+      "iv": 50.0,
       "last": 0.06,
       "bid": 0.06,
       "ask": 0.09,
@@ -1281,7 +1281,7 @@
       "volume": 219,
       "oi": 4,
       "ratio": 54.75,
-      "iv": 51.8,
+      "iv": 57.9,
       "last": 4.03,
       "bid": 3.3,
       "ask": 4.5,
@@ -1295,7 +1295,7 @@
       "volume": 433,
       "oi": 8,
       "ratio": 54.12,
-      "iv": 83.8,
+      "iv": 90.5,
       "last": 4.27,
       "bid": 4.05,
       "ask": 4.25,
@@ -1309,7 +1309,7 @@
       "volume": 2836,
       "oi": 55,
       "ratio": 51.56,
-      "iv": 36.5,
+      "iv": 44.7,
       "last": 2.83,
       "bid": 2.53,
       "ask": 2.84,
@@ -1323,7 +1323,7 @@
       "volume": 741,
       "oi": 15,
       "ratio": 49.4,
-      "iv": 42.7,
+      "iv": 50.8,
       "last": 0.04,
       "bid": 0.04,
       "ask": 0.07,
@@ -1337,7 +1337,7 @@
       "volume": 687,
       "oi": 14,
       "ratio": 49.07,
-      "iv": 66.2,
+      "iv": 74.0,
       "last": 10.06,
       "bid": 9.0,
       "ask": 10.0,
@@ -1351,7 +1351,7 @@
       "volume": 469,
       "oi": 10,
       "ratio": 46.9,
-      "iv": 48.7,
+      "iv": 54.2,
       "last": 1.38,
       "bid": 1.16,
       "ask": 1.21,
@@ -1365,7 +1365,7 @@
       "volume": 231,
       "oi": 5,
       "ratio": 46.2,
-      "iv": 84.8,
+      "iv": 94.8,
       "last": 24.05,
       "bid": 23.75,
       "ask": 26.45,
@@ -1379,7 +1379,7 @@
       "volume": 4469,
       "oi": 101,
       "ratio": 44.25,
-      "iv": 57.9,
+      "iv": 71.0,
       "last": 15.67,
       "bid": 14.3,
       "ask": 15.65,
@@ -1393,7 +1393,7 @@
       "volume": 877,
       "oi": 20,
       "ratio": 43.85,
-      "iv": 50.6,
+      "iv": 62.0,
       "last": 4.9,
       "bid": 4.75,
       "ask": 5.0,
@@ -1407,7 +1407,7 @@
       "volume": 260,
       "oi": 6,
       "ratio": 43.33,
-      "iv": 124.4,
+      "iv": 139.1,
       "last": 147.36,
       "bid": 144.8,
       "ask": 154.75,
@@ -1421,7 +1421,7 @@
       "volume": 864,
       "oi": 20,
       "ratio": 43.2,
-      "iv": 45.9,
+      "iv": 51.3,
       "last": 12.66,
       "bid": 12.35,
       "ask": 13.55,
@@ -1435,7 +1435,7 @@
       "volume": 9540,
       "oi": 224,
       "ratio": 42.59,
-      "iv": 60.6,
+      "iv": 52.5,
       "last": 8.9,
       "bid": 8.25,
       "ask": 8.9,
@@ -1449,7 +1449,7 @@
       "volume": 381,
       "oi": 9,
       "ratio": 42.33,
-      "iv": 176.7,
+      "iv": 190.8,
       "last": 51.55,
       "bid": 62.6,
       "ask": 65.95,
@@ -1463,7 +1463,7 @@
       "volume": 5891,
       "oi": 147,
       "ratio": 40.07,
-      "iv": 57.5,
+      "iv": 70.4,
       "last": 18.3,
       "bid": 17.65,
       "ask": 17.25,
@@ -1477,7 +1477,7 @@
       "volume": 1155,
       "oi": 29,
       "ratio": 39.83,
-      "iv": 38.1,
+      "iv": 46.6,
       "last": 10.8,
       "bid": 9.9,
       "ask": 12.05,
@@ -1491,7 +1491,7 @@
       "volume": 460,
       "oi": 12,
       "ratio": 38.33,
-      "iv": 52.2,
+      "iv": 64.0,
       "last": 8.7,
       "bid": 8.3,
       "ask": 9.65,
@@ -1505,7 +1505,7 @@
       "volume": 1394,
       "oi": 37,
       "ratio": 37.68,
-      "iv": 60.2,
+      "iv": 73.8,
       "last": 16.0,
       "bid": 14.1,
       "ask": 16.1,
@@ -1519,7 +1519,7 @@
       "volume": 3403,
       "oi": 94,
       "ratio": 36.2,
-      "iv": 66.0,
+      "iv": 80.9,
       "last": 0.05,
       "bid": 0.08,
       "ask": 0.09,
@@ -1533,7 +1533,7 @@
       "volume": 210,
       "oi": 6,
       "ratio": 35.0,
-      "iv": 46.6,
+      "iv": 50.8,
       "last": 0.55,
       "bid": 0.49,
       "ask": 0.6,
@@ -1547,7 +1547,7 @@
       "volume": 244,
       "oi": 7,
       "ratio": 34.86,
-      "iv": 62.0,
+      "iv": 69.3,
       "last": 6.4,
       "bid": 6.15,
       "ask": 6.7,
@@ -1561,7 +1561,7 @@
       "volume": 208,
       "oi": 6,
       "ratio": 34.67,
-      "iv": 55.8,
+      "iv": 62.4,
       "last": 3.62,
       "bid": 2.91,
       "ask": 3.65,
@@ -1575,7 +1575,7 @@
       "volume": 933,
       "oi": 27,
       "ratio": 34.56,
-      "iv": 78.6,
+      "iv": 96.3,
       "last": 12.6,
       "bid": 10.85,
       "ask": 12.95,
@@ -1589,7 +1589,7 @@
       "volume": 928,
       "oi": 27,
       "ratio": 34.37,
-      "iv": 54.5,
+      "iv": 66.7,
       "last": 0.61,
       "bid": 0.45,
       "ask": 0.8,
@@ -1603,7 +1603,7 @@
       "volume": 2606,
       "oi": 76,
       "ratio": 34.29,
-      "iv": 119.5,
+      "iv": 124.2,
       "last": 0.04,
       "bid": 0.0,
       "ask": 0.04,
@@ -1617,7 +1617,7 @@
       "volume": 2161,
       "oi": 64,
       "ratio": 33.77,
-      "iv": 44.8,
+      "iv": 50.0,
       "last": 11.53,
       "bid": 11.2,
       "ask": 13.1,
@@ -1631,7 +1631,7 @@
       "volume": 1047,
       "oi": 31,
       "ratio": 33.77,
-      "iv": 31.7,
+      "iv": 38.8,
       "last": 5.6,
       "bid": 4.65,
       "ask": 5.95,
@@ -1645,7 +1645,7 @@
       "volume": 840,
       "oi": 25,
       "ratio": 33.6,
-      "iv": 48.9,
+      "iv": 58.9,
       "last": 1.17,
       "bid": 1.08,
       "ask": 1.21,
@@ -1659,7 +1659,7 @@
       "volume": 4061,
       "oi": 121,
       "ratio": 33.56,
-      "iv": 26.3,
+      "iv": 32.2,
       "last": 0.68,
       "bid": 0.5,
       "ask": 0.68,
@@ -1673,7 +1673,7 @@
       "volume": 838,
       "oi": 25,
       "ratio": 33.52,
-      "iv": 33.9,
+      "iv": 41.5,
       "last": 8.0,
       "bid": 8.05,
       "ask": 8.35,
@@ -1687,7 +1687,7 @@
       "volume": 401,
       "oi": 12,
       "ratio": 33.42,
-      "iv": 36.5,
+      "iv": 44.8,
       "last": 3.3,
       "bid": 3.25,
       "ask": 3.45,
@@ -1701,7 +1701,7 @@
       "volume": 3173,
       "oi": 95,
       "ratio": 33.4,
-      "iv": 32.9,
+      "iv": 40.3,
       "last": 0.98,
       "bid": 0.96,
       "ask": 0.91,
@@ -1715,7 +1715,7 @@
       "volume": 951,
       "oi": 29,
       "ratio": 32.79,
-      "iv": 43.0,
+      "iv": 50.0,
       "last": 0.03,
       "bid": 0.01,
       "ask": 0.04,
@@ -1729,7 +1729,7 @@
       "volume": 600,
       "oi": 19,
       "ratio": 31.58,
-      "iv": 183.8,
+      "iv": 198.4,
       "last": 69.05,
       "bid": 54.85,
       "ask": 57.5,
@@ -1743,7 +1743,7 @@
       "volume": 16403,
       "oi": 532,
       "ratio": 30.83,
-      "iv": 56.1,
+      "iv": 68.8,
       "last": 3.72,
       "bid": 3.6,
       "ask": 4.45,
@@ -1757,7 +1757,7 @@
       "volume": 1960,
       "oi": 65,
       "ratio": 30.15,
-      "iv": 35.2,
+      "iv": 43.1,
       "last": 4.57,
       "bid": 4.45,
       "ask": 5.65,
@@ -1771,7 +1771,7 @@
       "volume": 352,
       "oi": 12,
       "ratio": 29.33,
-      "iv": 129.2,
+      "iv": 139.5,
       "last": 0.78,
       "bid": 0.74,
       "ask": 0.82,
@@ -1785,7 +1785,7 @@
       "volume": 2999,
       "oi": 105,
       "ratio": 28.56,
-      "iv": 56.2,
+      "iv": 68.8,
       "last": 13.26,
       "bid": 13.0,
       "ask": 14.4,
@@ -1799,7 +1799,7 @@
       "volume": 882,
       "oi": 31,
       "ratio": 28.45,
-      "iv": 33.5,
+      "iv": 41.0,
       "last": 0.16,
       "bid": 0.15,
       "ask": 0.18,
@@ -1813,7 +1813,7 @@
       "volume": 1192,
       "oi": 42,
       "ratio": 28.38,
-      "iv": 57.9,
+      "iv": 70.9,
       "last": 8.27,
       "bid": 7.0,
       "ask": 8.5,
@@ -1827,7 +1827,7 @@
       "volume": 2604,
       "oi": 92,
       "ratio": 28.3,
-      "iv": 27.8,
+      "iv": 34.0,
       "last": 2.42,
       "bid": 2.26,
       "ask": 2.48,
@@ -1841,7 +1841,7 @@
       "volume": 1497,
       "oi": 53,
       "ratio": 28.25,
-      "iv": 57.1,
+      "iv": 69.9,
       "last": 6.8,
       "bid": 6.7,
       "ask": 7.4,
@@ -1852,145 +1852,145 @@
     {
       "ticker": "ORCL",
       "date": "2026-12-14",
-      "days_away": 2,
+      "days_away": 1,
       "eps_estimate": 1.8896
     },
     {
       "ticker": "MU",
       "date": "2026-12-17",
-      "days_away": 5,
-      "eps_estimate": 38.2881
+      "days_away": 4,
+      "eps_estimate": 38.3243
     },
     {
       "ticker": "ARQQ",
       "date": "2026-12-17",
-      "days_away": 5,
+      "days_away": 4,
       "eps_estimate": null
     },
     {
       "ticker": "TSM",
       "date": "2027-01-14",
-      "days_away": 33,
+      "days_away": 32,
       "eps_estimate": 5.1641
     },
     {
       "ticker": "ASML",
       "date": "2027-01-27",
-      "days_away": 46,
+      "days_away": 45,
       "eps_estimate": 15.3884
     },
     {
       "ticker": "LRCX",
       "date": "2027-01-27",
-      "days_away": 46,
+      "days_away": 45,
       "eps_estimate": 2.3494
     },
     {
       "ticker": "MSFT",
       "date": "2027-01-27",
-      "days_away": 46,
+      "days_away": 45,
       "eps_estimate": 4.8528
     },
     {
       "ticker": "META",
       "date": "2027-01-27",
-      "days_away": 46,
+      "days_away": 45,
       "eps_estimate": 8.7188
     },
     {
       "ticker": "IBM",
       "date": "2027-01-27",
-      "days_away": 46,
+      "days_away": 45,
       "eps_estimate": 4.6297
     },
     {
       "ticker": "INTC",
       "date": "2027-01-28",
-      "days_away": 47,
+      "days_away": 46,
       "eps_estimate": 0.2489
     },
     {
       "ticker": "PLTR",
       "date": "2027-02-01",
-      "days_away": 51,
+      "days_away": 50,
       "eps_estimate": 0.5229
     },
     {
       "ticker": "AMD",
       "date": "2027-02-02",
-      "days_away": 52,
+      "days_away": 51,
       "eps_estimate": 2.9308
     },
     {
       "ticker": "SMCI",
       "date": "2027-02-02",
-      "days_away": 52,
+      "days_away": 51,
       "eps_estimate": 1.7811
     },
     {
       "ticker": "QCOM",
       "date": "2027-02-03",
-      "days_away": 53,
+      "days_away": 52,
       "eps_estimate": 2.2546
     },
     {
       "ticker": "GOOGL",
       "date": "2027-02-03",
-      "days_away": 53,
+      "days_away": 52,
       "eps_estimate": 3.2531
     },
     {
       "ticker": "AMZN",
       "date": "2027-02-04",
-      "days_away": 54,
+      "days_away": 53,
       "eps_estimate": 2.4911
     },
     {
       "ticker": "AMAT",
       "date": "2027-02-11",
-      "days_away": 61,
+      "days_away": 60,
       "eps_estimate": 4.3682
     },
     {
       "ticker": "NVDA",
       "date": "2027-02-24",
-      "days_away": 74,
+      "days_away": 73,
       "eps_estimate": 2.8696
     },
     {
       "ticker": "IONQ",
       "date": "2027-02-24",
-      "days_away": 74,
+      "days_away": 73,
       "eps_estimate": -0.3883
     },
     {
       "ticker": "SOUN",
       "date": "2027-02-25",
-      "days_away": 75,
+      "days_away": 74,
       "eps_estimate": -0.04
     },
     {
       "ticker": "QBTS",
       "date": "2027-02-25",
-      "days_away": 75,
+      "days_away": 74,
       "eps_estimate": -0.0619
     },
     {
       "ticker": "QUBT",
       "date": "2027-03-01",
-      "days_away": 79,
+      "days_away": 78,
       "eps_estimate": -0.0833
     },
     {
       "ticker": "AVGO",
       "date": "2027-03-03",
-      "days_away": 81,
-      "eps_estimate": 4.2608
+      "days_away": 80,
+      "eps_estimate": 3.8282
     },
     {
       "ticker": "RGTI",
       "date": "2027-03-04",
-      "days_away": 82,
+      "days_away": 81,
       "eps_estimate": -0.055
     }
   ],
@@ -2839,10 +2839,10 @@
   "news": [
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "Trump Backs TSMC\u2019s Fifth US Chip Factory Amid Nvidia & AMD Export Probe - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0ViNml0bmtwcklmX3RjUWFsS1hqRGhUeklKemRiVzdoRGt2Z1hsb3JQSzJMQ0FYa05IUXltT1FRWi0yUXlDZlRWdGFGUlNXU05fcWVlb3NteGFtRVExd04xTFdMRnlldl9RNTJnRDcwWTlzZmlVSk5ld0RXbE1qOEpNVnByUGxYY3loQkpZVnJkRXhIZVF1Rkg5ekZIdHphUEtj?oc=5",
-      "published": "Sat, 05 Dec 2026 14:19:47 GMT",
-      "summary": "Trump Backs TSMC\u2019s Fifth US Chip Factory Amid Nvidia & AMD Export Probe&nbsp;&nbsp;Coinpaper"
+      "title": "TSMC Sinks 20% in a Week on Nvidia Jitters and New US Chip Curbs on China. Time to Buy? - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXRmcl9Fd2duWjVfUk9oZ092NTRRYkpvZW15NEpZbU5iRTVSLWhBWkJ4WVJTeWMtR0d1dmpkaThDVW1ydkVwVEZyaEM1OTR3WlNONEJqbmhCb2oxN0FaVDllVE1vTDREUkJ1WG1FRWFwMm1iVUM2aFJJTDk4RHoyN2Q1VlpEeTZhU09UTkVwSkZ0NGZqWWRDV0otZmFma3ZfazJaNzlyVERtbmNNQjJB?oc=5",
+      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "summary": "TSMC Sinks 20% in a Week on Nvidia Jitters and New US Chip Curbs on China. Time to Buy?&nbsp;&nbsp;TIKR.com"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
@@ -2850,13 +2850,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2YyRTZFMWhVUzZfU0hiQTlZR3U4M3MxbG5Hbk83cHJUYThyWnNYcWY5RlBtcW1jOHpVN1ltbzRsSFlndjhYMXE1TEp1N2RoMU1OYkRESlNpclVST3haa25hQ183bDQ5Y01jTXpFTTFaUDVTSGlkUG9QOXlrX2N0Y1YxUHJ3dVltS2fSAY8BQVVfeXFMTWRwQjNxWEtubmFzbms0UTJNTUZVMi1NNDY3NXJMQWpwNnlDMDluRXZUemNkZE1fS2w0M3hJQS1DVHFTUzA2YVRmM3ZqcHVraTJaVHdZd3hVT1JDd2J6dWNyRnNPR3FmbTRvSnRGRlQ4TEQtSGRnc3QwT0l5NjIyR1BreVQwQzNScC1ZQ2ROWVU?oc=5",
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
       "summary": "Nvidia\u2019s turmoil is prompting a rotation across chip stocks. Here's what we know&nbsp;&nbsp;CNBC"
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "TSMC Sinks 20% in a Week on Nvidia Jitters and New US Chip Curbs on China. Time to Buy? - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXRmcl9Fd2duWjVfUk9oZ092NTRRYkpvZW15NEpZbU5iRTVSLWhBWkJ4WVJTeWMtR0d1dmpkaThDVW1ydkVwVEZyaEM1OTR3WlNONEJqbmhCb2oxN0FaVDllVE1vTDREUkJ1WG1FRWFwMm1iVUM2aFJJTDk4RHoyN2Q1VlpEeTZhU09UTkVwSkZ0NGZqWWRDV0otZmFma3ZfazJaNzlyVERtbmNNQjJB?oc=5",
-      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "summary": "TSMC Sinks 20% in a Week on Nvidia Jitters and New US Chip Curbs on China. Time to Buy?&nbsp;&nbsp;TIKR.com"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
@@ -2881,10 +2874,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0c1cGltSlUySlVYQnE3cFFmdkFGRU9HcjFORFdsMlpSVGtxbFZOQU9mTkdoZWRCcUJrYkVqQzNfTkZqeW8xN1VPSGZ3cDk2UWxZcFZXOW81cWpRaE15QnBlQWlfVTlPd2xNZTRNeFU4emxhb0pfTzFOTTZTMUFrb0k4dTNXOHB0bHJRTmltYUJDSkY4T21nMm1tbXJEMFhJdG93cUh0Sm4wMnAyTkFiNzByV2tzZ0N4LU5iMDdLbVJ3emFjNHlOYV9qUXVUSlZuc2Y0LXRjUDAyaWk2aHJROTFOZ0FZVHo3enNEUzZxMGdWZ2M3bnB0Ng?oc=5",
-      "published": "Fri, 04 Dec 2026 14:13:00 GMT",
-      "summary": "Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks&nbsp;&nbsp;24/7 Wall St."
+      "title": "Taiwan Semiconductor Falls 4% as U.S. Tightens AI Chip Curbs on China; Intel Drops 3%, AMD Slides 2% - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTYxU1FmUU5YaC1IY0pVU2FNWHVqZkpud3MybzRhZW9MR3RYNDdwUGFzSkJWTEJELWVWcFNIWU1GcU94QnRJRDl0OUYtTXVyeFlacWxLQnVWRTh0ZmVKaEwyNHd1MUtNdWZ6X1diRW5IZVJOeHVWQS1pRndMQTdUbGw0ODNZTmdYUjRCRUx0VHFtZDdvT3k0clRGdTRDYS1tek1hcEFGLVVjaUZ2bzdRdDJfOXh3RGdVMTg5S0ZFS0txdm8xWmJJaWQ3RFItZ2hNRkw2ZA?oc=5",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "summary": "Taiwan Semiconductor Falls 4% as U.S. Tightens AI Chip Curbs on China; Intel Drops 3%, AMD Slides 2%&nbsp;&nbsp;24/7 Wall St."
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
@@ -2902,10 +2895,24 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "[News] NVIDIA Order Cuts Reportedly Loom Amid Huang Controversy; AMD, ASIC Rivals May Gain TSMC Capacity - TrendForce",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc3pJRU1mT2lVNzI0SjNFRl9PejVxY2hSaWJyRGlwejJkTUM5MWZ2Z3NENFppNlFHc19yM182LWZxc3luV3VnelJyeVZpaUw0X0poZnpQQ0JreWJCclFUVGtZX3VBWnVmNFhKX3pnSjRZV2RyVVpDS214Smd5SlJRNVVNZ1ZueWl2TE9iYnU3OS1RMWpMRWZXUmZzZ0wtNFdqbm15cmx6aTJ4cXZsSHpHb3B2MjJwalg0dW5hSkdES3V6ci1CQUhELTdDc2JKMlFYNm9VaEdwSDdLUGdr?oc=5",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "summary": "[News] NVIDIA Order Cuts Reportedly Loom Amid Huang Controversy; AMD, ASIC Rivals May Gain TSMC Capacity&nbsp;&nbsp;TrendForce"
+      "title": "TSM\u2019s Record Sales Say AI Chips Are Booming. The Nvidia-AMD Fight Is Now About Who Keeps the Margin - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSW5oRnc4bWlJWUU3eW9NQmVrRTVQQ2hGNXV6TlNmX0U1RkplbHFpU3YxeUpLVUpGU1RkNHdrRUZhWGhpNTVrRG1USzJVNFBSdENzNGU2NFRScHktc0hOaExZUHFIeDlPNUR3R0h6M3Y2SEZ5MGlFaUVGbXRkbVowTTlrc0VhdE01QlZvN1dtb1dSSWs?oc=5",
+      "published": "Fri, 11 Sep 2026 07:00:00 GMT",
+      "summary": "TSM\u2019s Record Sales Say AI Chips Are Booming. The Nvidia-AMD Fight Is Now About Who Keeps the Margin&nbsp;&nbsp;Yahoo Finance"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Beyond Nvidia, AMD, and Broadcom: Why This Chip Stock Will Emerge as the Biggest Winner of the AI Semiconductor Boom - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWJhbHpIQ1k4UF96ZTgwQnR1dkpLelRhWWphRWQtMlhjNnFhamZ1aVhVOEo5SS0yNEgza2taMWhDZmVJbHJ5dWRuWk9ZVm1PS2JIRngzS29GWmJIbGxqeVM2VkpoUTBxZkdRQUUzaUdEd3ByOVlOUmVXbXZTOXRQb1ZYX0M0XzhMOVBxa0hfeHljbEduS0hxMA?oc=5",
+      "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "summary": "Beyond Nvidia, AMD, and Broadcom: Why This Chip Stock Will Emerge as the Biggest Winner of the AI Semiconductor Boom&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "TSMC Jumped 6% on a Report It Could Make Memory Chips for Nvidia - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLThISkFpaFQ2b3BIQVVMTXFDcWdTX3d4ZnFzQVFEc2U3WGRNZUp1dlkwZmc5V29vQUVGcXZCZ3Y5X2RTRGltWC0wdkNia1VnM2pCZFlLdXFRV1UyM3lWZ2tDWUZ2Y21Bc1hrcktOUGNmRFlNSFlWNmRNVGdXekxNNkJueHdkOWtkU29yeHBERkV4RGc0azJONTJzTERxT0JOaXJValBKb1RQSzg?oc=5",
+      "published": "Sat, 07 Nov 2026 08:00:00 GMT",
+      "summary": "TSMC Jumped 6% on a Report It Could Make Memory Chips for Nvidia&nbsp;&nbsp;24/7 Wall St."
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
@@ -2913,13 +2920,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajBIQVJwYUNFRGNGRE43Zm9HQlVqZUp2X0l4OThSWGk1R0JfbHdWLW9MQWNib0otSzBya3YybmJPOXlwSjRrRi14QmkxWklOV1JsZEhpc1BDNkphOUdPTmVZT0ZiZUhfXzNNNmZWM21oY04weVJNY2VfOU1TRHJERElfYllUWVNJMHdkS291b2ZuQTlhSGpqZXVaeks4cF82bjZfVlJyWUJRWS13X3RCNkxlMVRob2JnNUNPMWdUT05xX1prUjF6NURIZ3JoNjhaM1EwT3BMRXVwb09zTGNZTA?oc=5",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT",
       "summary": "AMD, Broadcom, CoreWeave stocks mixed on Nvidia Q3 earnings beat&nbsp;&nbsp;Yahoo Finance"
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "Taiwan Semiconductor Falls 4% as U.S. Tightens AI Chip Curbs on China; Intel Drops 3%, AMD Slides 2% - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTYxU1FmUU5YaC1IY0pVU2FNWHVqZkpud3MybzRhZW9MR3RYNDdwUGFzSkJWTEJELWVWcFNIWU1GcU94QnRJRDl0OUYtTXVyeFlacWxLQnVWRTh0ZmVKaEwyNHd1MUtNdWZ6X1diRW5IZVJOeHVWQS1pRndMQTdUbGw0ODNZTmdYUjRCRUx0VHFtZDdvT3k0clRGdTRDYS1tek1hcEFGLVVjaUZ2bzdRdDJfOXh3RGdVMTg5S0ZFS0txdm8xWmJJaWQ3RFItZ2hNRkw2ZA?oc=5",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "summary": "Taiwan Semiconductor Falls 4% as U.S. Tightens AI Chip Curbs on China; Intel Drops 3%, AMD Slides 2%&nbsp;&nbsp;24/7 Wall St."
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
@@ -2993,17 +2993,31 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
-      "title": "Investors Are Ditching the Magnificent 7 For a New Group of Stocks: The MANGOS - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQnFTR0dlNWRwakNscTBwVENXNlFVT3h3dkFKWG9BbkZ4U1RUdEcwYlViMjRER0p5Vl9ndHZvS2I0UF9ja0JETTNKZnFhX1FDU0drVDFwVlZzb0hLa2tqQUVVY0lXT1VnQklkSjlSX1d2WEZJQ3p4dS1rb3Q0X3hxcHd4STNxM2hVRWFMSFJtTWRqMjZYdmRKNE1jV0hWMFpDMlEwaGNQR0xHdWhvOWxpcGtoQVZjelRzN0lEanl3?oc=5",
-      "published": "Wed, 10 Jun 2026 07:00:00 GMT",
-      "summary": "Investors Are Ditching the Magnificent 7 For a New Group of Stocks: The MANGOS&nbsp;&nbsp;24/7 Wall St."
+      "title": "Big Tech set to spend $650 billion in 2026 as AI investments soar - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFYMkRUU20tZXcwTjlzNEdxNXF4MlBBVTQ5a3pKQzhwSHlEQjVkZFhLTGdHOGtzTFVJR3puVF9GN2lfTWZzTzZpc29vSHVsRi1vVmpOZnhNRTJCVzRPX2owU20zRFZaYUY2Rk9lRXZmZGJxMWhrcUF5MlE0MHcwaVNBYXB2M1Vkamx1VUpaOEVHNHpGQTNUSmYzcW05SXQ2Ni0zWllhM0F6aG9ERGpN?oc=5",
+      "published": "Fri, 06 Feb 2026 08:00:00 GMT",
+      "summary": "Big Tech set to spend $650 billion in 2026 as AI investments soar&nbsp;&nbsp;Yahoo Finance"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
-      "title": "2 Bargain Artificial Intelligence (AI) Stocks to Buy Now Down Around 25% From Their All-Time Highs - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFRiRC15TFY4QVNIQUdZOWR3RFVmcDZwdWpIWGhDWTFMR0otcWI1QW5ZbjI4WVdleGF2cUdNbEt1bHVITnlia05QeGx5RS12VWRncjB5bjFqTzMybXBDMUNuN2x0V3pKYnRzYjVBRFk2WHpEUzF1UWFvV3loc2M1WU04QzRnV1prOVBiQkl1cTZfblA4RDJ5Tg?oc=5",
-      "published": "Wed, 10 Jun 2026 07:00:00 GMT",
-      "summary": "2 Bargain Artificial Intelligence (AI) Stocks to Buy Now Down Around 25% From Their All-Time Highs&nbsp;&nbsp;The Motley Fool"
+      "title": "3 Screaming Buy Artificial Intelligence (AI) Stocks Set for a Massive Summer Rebound - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSTU1YWFRNVRXU2RFNVVrajBpdnBOUV9kNVRraFlCOU5OdFEwTzItWlJnaUpkX1hnV2pLUHdRWlh6TUFLWHlzc05PVUN1NDhOaDZFaGNOeHZETllwSVhKck54MTBHbjhoc04yRTZYaTBUMENBUmFTSWZyTUs1cV9YTjN0bkpuUDJzY3ZFcS1nODVaYlJUTllR?oc=5",
+      "published": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "summary": "3 Screaming Buy Artificial Intelligence (AI) Stocks Set for a Massive Summer Rebound&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "IBM Sees \u201c$30 Billion in Annual Quantum Revenue\u201d Potential Within a Decade. IonQ\u2019s Lead Faces a Giant - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHpnelVZWkdieWtCTWxlYnFYYzZDdkk1SExScG41YVdCWlBiUkFIUHNYOGRVN2pjeWM5R3FYY05QMmhjU1k3b0RGdmFWcE94bXk2WUNpdEVLckRTTk9WcXB5UVZJa3ViTjBFZHdsR0dDOWg3NElVZk5jR2FpSmNjdkhrMDFwUUtibkVYQVlKOGpUVjJ3bGNSZHAyMEg4dTd1YUNtNDdmdUN1WGtjZzVXaWNDLTRwbzRhRHRPU2dybw?oc=5",
+      "published": "Sun, 13 Dec 2026 01:07:30 GMT",
+      "summary": "IBM Sees \u201c$30 Billion in Annual Quantum Revenue\u201d Potential Within a Decade. IonQ\u2019s Lead Faces a Giant&nbsp;&nbsp;TIKR.com"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNR3FfWmtMQm1jdElocGdIU29kV1Rtd3F0cGhTeDRIRUlFVjNZZENUZTdzd001a05FRXJuc1I3SWttWHNEYTNnczI4c2tMN25Bb2FqTlRpN2M4eVVpaERNRTNZT1FOTHVzN3g0V01RZ1lfMlp5QWpXRVBVak1SaU5pOFBnaHQ2X2J6WDJ2SG1ZaVJLakk3R2Q5LVE4YkVDS2VObzJhaWFaeGNOTVByZHZ6dTBDZm5aZ1h5SmtUYzF1cmxQejhYMElSa1NIWm1Uc1dxZWs5MGxBUnV3YjFfeWlxY3RwWERtM0NEV2xuMzR4QTRWLWlKdm8yVm93QU1HSURsUlJwbWpyQ3c3WU9BNHBTT2JOWGxQdUh5alNvakRBWjhvQQ?oc=5",
+      "published": "Sat, 12 Dec 2026 16:52:03 GMT",
+      "summary": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It.&nbsp;&nbsp;The Globe and Mail"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
@@ -3011,13 +3025,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdHMwSTI1bGFxcTFKZDB6X3JUbFhacllIM3Z4a3ZlTnR3X3VvSE5mZzh2T3JZOXdiZ3cyRU5xUGhnbURvSGpjNl92b1pXejRTQ0lHd2w0X3FOR284M1h5LVBrZXEtSnN0Mm5IQmM1UmUyQW9tSkZrd0dpMDFKdzBfNUpxM01hZEVQaHVycm9YMi1mUXpwaUJJN1kxUy1MdU1vQVpHeGVNLW5fcElnaDZ5SjAxZVl0Y29xWlFEWG5YUy02TFJRaUs3VTF1VS1rdTVvajF0M2Uxem0tekcyalQ1NWRSZnhMUGQyN3VWZUZYVkhFUWl4?oc=5",
       "published": "Fri, 11 Dec 2026 20:06:00 GMT",
       "summary": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream&nbsp;&nbsp;24/7 Wall St."
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "IBM\u2019s CEO Calls $30 Billion of Quantum Revenue \u201cLikely a Conservative Number.\u201d IonQ and Rigetti Should Take Note - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ08wTXZLS1hiTUdxdE5BZEpwa2FKcmF0YmpvUXpIN0tjZ0FKQ19yRG1kdlc2U1oxZFJEb1NmMFJMemM4c0VGWERqZU9wS3g2Wm1LYWJiMnotMms2TVBQVG0zWmlZX3NqVlJIYUt5dXVIbHF5UXQtSUFiYWJLaXNFOVllWEo5RW5XWkV1ZUtNQWJvZWtHS1o5N0lTSzFmRFhvVFNKM3p3VmtTdGkzUnE5enpUam8zRGlaMnkwVUNTNWc0Q0NaTHU5azF5enZNdw?oc=5",
-      "published": "Fri, 11 Dec 2026 21:22:20 GMT",
-      "summary": "IBM\u2019s CEO Calls $30 Billion of Quantum Revenue \u201cLikely a Conservative Number.\u201d IonQ and Rigetti Should Take Note&nbsp;&nbsp;TIKR.com"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
@@ -3035,13 +3042,6 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd0dKemRnaXhYLUE4bFFRNmhyM3YwQ2VsSGZ6NFVvbF8waG0xNnhaTzgtdnlqRkxZcGlCTmt1cmdqOFlSUVFLNjUtRzJmMWxwM1VGbTRuYXlMYThuck05dmtmUW5Hc3NvbUs1bV8yZHpoWGk0bHJwajQ5WlVxQkU5MzNBUUh1SEtPUXhuQm9zX2ZqNnJDR1E2NUpTckUyaXgtaHc3dkpKcWpsTUFXU0M1TjQ0eEd3MU9xYklvdkZCMi1RQWNvM1NON0RGTDlNdDd1NmEzSUY0T1pUY0tYcmlqNk1VNEt4bzRLQWVkSFVOVUpscVUxZ0VvOGpQRnJYeExOeC1tdmFISUFtMnBpTzV0RWpJOEs3Smt6bW5qN3plOA?oc=5",
-      "published": "Wed, 09 Dec 2026 05:35:11 GMT",
-      "summary": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One&nbsp;&nbsp;The Globe and Mail"
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
       "title": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM\u2019s Quantum Day - TIKR.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTZWYTBNN01rbXI4VXI5SGhQZGw4V0N0YzJxNzJQMTd5TFF6aEx4bTVFQ2hJWGkzZGhCT2NlV1gyU1ZybzZuUV9PNkxwUllaZlY4eTloUXFFcjV5NGR3QzdRdThocUo4VHpiTmYyZUFLSUo0MmJ5eXA5T1dqWHlybHh6M0dualZ4RjBnSVp6M2ZuQTRHdmNWcUMzaw?oc=5",
       "published": "Thu, 10 Dec 2026 20:37:41 GMT",
@@ -3053,6 +3053,13 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanVaQ3p2c0RjTlRKdHNxalF4U3UyUWJOVmVEWXFWaFBMQUFlUGo0N2s3eGxzWEdwVHlVZmxnUk1uZC1xbFdmUEVaWHJPaF9pRzRibFRBM19vRnBYUGd1b0ZmNk56RVk0SXBVM0xNUVZqWmlJQ3paWGN1TW5ZQ19NMThTdHRGemRXM1lsT2dPTDk3Y01qc3dJeEoxdjN1QTQ2NmgtcEpB?oc=5",
       "published": "Tue, 22 Sep 2026 07:00:00 GMT",
       "summary": "2 Magnificent Quantum Computing Stocks to Buy and Hold for 10 Years&nbsp;&nbsp;Yahoo Finance"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd0dKemRnaXhYLUE4bFFRNmhyM3YwQ2VsSGZ6NFVvbF8waG0xNnhaTzgtdnlqRkxZcGlCTmt1cmdqOFlSUVFLNjUtRzJmMWxwM1VGbTRuYXlMYThuck05dmtmUW5Hc3NvbUs1bV8yZHpoWGk0bHJwajQ5WlVxQkU5MzNBUUh1SEtPUXhuQm9zX2ZqNnJDR1E2NUpTckUyaXgtaHc3dkpKcWpsTUFXU0M1TjQ0eEd3MU9xYklvdkZCMi1RQWNvM1NON0RGTDlNdDd1NmEzSUY0T1pUY0tYcmlqNk1VNEt4bzRLQWVkSFVOVUpscVUxZ0VvOGpQRnJYeExOeC1tdmFISUFtMnBpTzV0RWpJOEs3Smt6bW5qN3plOA?oc=5",
+      "published": "Wed, 09 Dec 2026 05:35:11 GMT",
+      "summary": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One&nbsp;&nbsp;The Globe and Mail"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
@@ -3070,24 +3077,17 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "SA Asks: Is now the time to buy quantum stocks? If so, which ones? (IONQ:NYSE) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1V4cTdBOXoyMHhVb2ZTdXlQaEhRWmFxZEJfLXFEQjA3YTRjMnZSYTh3OERDb25Tb014QVk0MXNuelctc0ljcjllcnZQaVFIbjBCbGJOcFp4RWRYMk40OWF3cWxJXzRDT2daaWdvajMyNmdzYmVWNlVHVnhFRGc5ZU85bWJQZGNxR3c1Tm83U0J3cXJ1T3NrRkd0RGF4QTBxT1E?oc=5",
-      "published": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "summary": "SA Asks: Is now the time to buy quantum stocks? If so, which ones? (IONQ:NYSE)&nbsp;&nbsp;Seeking Alpha"
+      "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORWoxWng5aE5QUWliVFNERV9ZZFJLaWd2MjNKNVVuVTRIRTVpc0otQW1oQlBzWGF2Qi1TbFViaEVKbkJhb0Y2Zm5yc1VZQ09VaERJSHE3Z0Jib3F1SHRGTWFQaWRwTFVIZjNWNUlmX2VodThzMXZtUE9Wd01WU3lrb0JVUUdYa09sNzFCa0V2aFEtSWJ1YlFMcndndXVZel82b3Znd0lac2NpLWs3bUlTS2pUSGlSVG8wWE56Tw?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "summary": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?&nbsp;&nbsp;The Motley Fool"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "Should You Buy These 4 Quantum Computing Stocks Before 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3poX0ZsQzJoeWQxbS1XYmZ0eW5UekEwR0g5N1VFaEpzV1dPb0Y1b09LNl9yX2xYbUtZaS1fT1c1S292RW9wZ2l5ZXZ0b1hOUjhBNUltODdPZUdmUmwyOTZGRGlYYVV2c0oyM2pqbWJBZXEtUkExVmlaOFZBenhQN3BIcXYzSG92RlNweGVVMWZLWkx5QWVsMQ?oc=5",
-      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "summary": "Should You Buy These 4 Quantum Computing Stocks Before 2027?&nbsp;&nbsp;The Motley Fool"
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "Quantum Computing: Hype or the Real Deal? - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajduUzVCX0JCZFMzMzUwNVU3SHRKdnltS1FDZGw1YWhzSDFiX25OcmJVMVZpekRFMXc1YVFVOTdZNFNjWF9pemVBWElWdmxpLXdweVVtUUl0T1piZFRVaU1FazBvbkNYdUo0bkY3SEtEUkVLWm1FWXlJdGZsU0t6VTlLNlJuMzVuMmJPVg?oc=5",
-      "published": "Wed, 03 Jun 2026 07:00:00 GMT",
-      "summary": "Quantum Computing: Hype or the Real Deal?&nbsp;&nbsp;Investing.com"
+      "title": "IBM\u2019s CEO Calls $30 Billion of Quantum Revenue \u201cLikely a Conservative Number.\u201d IonQ and Rigetti Should Take Note - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ08wTXZLS1hiTUdxdE5BZEpwa2FKcmF0YmpvUXpIN0tjZ0FKQ19yRG1kdlc2U1oxZFJEb1NmMFJMemM4c0VGWERqZU9wS3g2Wm1LYWJiMnotMms2TVBQVG0zWmlZX3NqVlJIYUt5dXVIbHF5UXQtSUFiYWJLaXNFOVllWEo5RW5XWkV1ZUtNQWJvZWtHS1o5N0lTSzFmRFhvVFNKM3p3VmtTdGkzUnE5enpUam8zRGlaMnkwVUNTNWc0Q0NaTHU5azF5enZNdw?oc=5",
+      "published": "Fri, 11 Dec 2026 21:22:20 GMT",
+      "summary": "IBM\u2019s CEO Calls $30 Billion of Quantum Revenue \u201cLikely a Conservative Number.\u201d IonQ and Rigetti Should Take Note&nbsp;&nbsp;TIKR.com"
     }
   ]
 }
