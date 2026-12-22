@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T21:35:12.830667Z",
+  "last_updated": "2026-12-22T02:53:04.703512Z",
   "sectors": {
     "Semiconductors": [
       "NVDA",
@@ -71,14 +71,14 @@
       "price": 141.44,
       "prev_close": 141.2809,
       "change_pct": 0.11,
-      "volume": 224278453,
-      "volume_fmt": "224.28M",
+      "volume": 224334232,
+      "volume_fmt": "224.33M",
       "market_cap": 3394560058593,
       "market_cap_fmt": "3.39T",
       "52w_high": 243.37,
       "52w_low": 118.25,
       "pe_ratio": 8.509,
-      "iv": 9.4,
+      "iv": 52.5,
       "beta": 2.318
     },
     "AMD": {
@@ -87,14 +87,14 @@
       "price": 504.94,
       "prev_close": 513.49,
       "change_pct": -1.67,
-      "volume": 30428987,
+      "volume": 30430137,
       "volume_fmt": "30.43M",
       "market_cap": 835708814471,
       "market_cap_fmt": "835.71B",
       "52w_high": 658.52,
       "52w_low": 188.22,
       "pe_ratio": 28.6237,
-      "iv": 3.4,
+      "iv": 64.2,
       "beta": 2.573
     },
     "INTC": {
@@ -103,14 +103,14 @@
       "price": 59.2,
       "prev_close": 58.63,
       "change_pct": 0.97,
-      "volume": 119409534,
-      "volume_fmt": "119.41M",
+      "volume": 119419123,
+      "volume_fmt": "119.42M",
       "market_cap": 314648004055,
       "market_cap_fmt": "314.65B",
       "52w_high": 142.35,
       "52w_low": 34.95,
       "pe_ratio": 32.9987,
-      "iv": 55.6,
+      "iv": 64.3,
       "beta": 2.437
     },
     "TSM": {
@@ -119,14 +119,14 @@
       "price": 358.04,
       "prev_close": 356.2,
       "change_pct": 0.52,
-      "volume": 14206210,
+      "volume": 14206950,
       "volume_fmt": "14.21M",
       "market_cap": 1856964835089,
       "market_cap_fmt": "1.86T",
       "52w_high": 487.47,
       "52w_low": 291.21,
       "pe_ratio": 15.2848,
-      "iv": 36.6,
+      "iv": 42.3,
       "beta": 1.236
     },
     "ASML": {
@@ -142,7 +142,7 @@
       "52w_high": 1999.96,
       "52w_low": 1050.0,
       "pe_ratio": 22.0038,
-      "iv": 39.4,
+      "iv": 45.5,
       "beta": 1.367
     },
     "AVGO": {
@@ -151,14 +151,14 @@
       "price": 399.79,
       "prev_close": 390.35,
       "change_pct": 2.42,
-      "volume": 28887262,
+      "volume": 28888567,
       "volume_fmt": "28.89M",
       "market_cap": 1912585927055,
       "market_cap_fmt": "1.91T",
       "52w_high": 495.0,
       "52w_low": 278.0,
       "pe_ratio": 13.028,
-      "iv": 2.2,
+      "iv": 44.9,
       "beta": 1.503
     },
     "MU": {
@@ -167,14 +167,14 @@
       "price": 800.0,
       "prev_close": 802.9835,
       "change_pct": -0.37,
-      "volume": 33359485,
+      "volume": 33362720,
       "volume_fmt": "33.36M",
       "market_cap": 904524060800,
       "market_cap_fmt": "904.52B",
       "52w_high": 1255.0,
       "52w_low": 268.29,
       "pe_ratio": 3.8776,
-      "iv": 4.5,
+      "iv": 65.0,
       "beta": 2.46
     },
     "QCOM": {
@@ -183,14 +183,14 @@
       "price": 165.15,
       "prev_close": 169.31,
       "change_pct": -2.46,
-      "volume": 12426635,
+      "volume": 12427464,
       "volume_fmt": "12.43M",
       "market_cap": 176710493469,
       "market_cap_fmt": "176.71B",
       "52w_high": 259.92,
       "52w_low": 121.99,
       "pe_ratio": 13.6004,
-      "iv": 43.9,
+      "iv": 50.7,
       "beta": 1.728
     },
     "AMAT": {
@@ -199,14 +199,14 @@
       "price": 317.75,
       "prev_close": 328.11,
       "change_pct": -3.16,
-      "volume": 7720992,
+      "volume": 7722518,
       "volume_fmt": "7.72M",
       "market_cap": 250109785685,
       "market_cap_fmt": "250.11B",
       "52w_high": 739.67,
       "52w_low": 255.96,
       "pe_ratio": 12.8149,
-      "iv": 53.9,
+      "iv": 62.2,
       "beta": 1.711
     },
     "LRCX": {
@@ -215,14 +215,14 @@
       "price": 191.13,
       "prev_close": 195.0,
       "change_pct": -1.98,
-      "volume": 12077882,
+      "volume": 12080185,
       "volume_fmt": "12.08M",
       "market_cap": 238754059329,
       "market_cap_fmt": "238.75B",
       "52w_high": 438.5,
       "52w_low": 170.76,
       "pe_ratio": 15.574,
-      "iv": 51.3,
+      "iv": 59.3,
       "beta": 2.052
     },
     "MSFT": {
@@ -231,14 +231,14 @@
       "price": 458.76,
       "prev_close": 453.5,
       "change_pct": 1.16,
-      "volume": 26306145,
+      "volume": 26309535,
       "volume_fmt": "26.31M",
       "market_cap": 3406841085196,
       "market_cap_fmt": "3.41T",
       "52w_high": 559.15,
       "52w_low": 349.2,
       "pe_ratio": 18.9541,
-      "iv": 4.1,
+      "iv": 31.3,
       "beta": 1.057
     },
     "GOOGL": {
@@ -247,14 +247,14 @@
       "price": 290.16,
       "prev_close": 284.1,
       "change_pct": 2.13,
-      "volume": 34861287,
-      "volume_fmt": "34.86M",
+      "volume": 34867206,
+      "volume_fmt": "34.87M",
       "market_cap": 3567227085021,
       "market_cap_fmt": "3.57T",
       "52w_high": 408.61,
       "52w_low": 259.0,
       "pe_ratio": 18.8435,
-      "iv": 5.3,
+      "iv": 33.5,
       "beta": 1.197
     },
     "META": {
@@ -263,14 +263,14 @@
       "price": 722.49,
       "prev_close": 713.31,
       "change_pct": 1.29,
-      "volume": 19983678,
+      "volume": 19984296,
       "volume_fmt": "19.98M",
       "market_cap": 1846858717916,
       "market_cap_fmt": "1.85T",
       "52w_high": 779.82,
       "52w_low": 520.26,
       "pe_ratio": 20.3186,
-      "iv": 3.0,
+      "iv": 36.4,
       "beta": 1.258
     },
     "AMZN": {
@@ -279,14 +279,14 @@
       "price": 269.62,
       "prev_close": 265.9747,
       "change_pct": 1.37,
-      "volume": 43835296,
+      "volume": 43836829,
       "volume_fmt": "43.84M",
       "market_cap": 2915438297265,
       "market_cap_fmt": "2.92T",
       "52w_high": 287.2,
       "52w_low": 196.0,
       "pe_ratio": 24.6648,
-      "iv": 1.9,
+      "iv": 27.4,
       "beta": 1.46
     },
     "ORCL": {
@@ -295,14 +295,14 @@
       "price": 120.98,
       "prev_close": 120.6777,
       "change_pct": 0.25,
-      "volume": 36800767,
+      "volume": 36804476,
       "volume_fmt": "36.80M",
       "market_cap": 379810308598,
       "market_cap_fmt": "379.81B",
       "52w_high": 250.25,
       "52w_low": 92.27,
-      "pe_ratio": 11.1466,
-      "iv": 48.5,
+      "pe_ratio": 11.1313,
+      "iv": 53.8,
       "beta": 1.813
     },
     "PLTR": {
@@ -311,14 +311,14 @@
       "price": 207.04,
       "prev_close": 204.9895,
       "change_pct": 1.0,
-      "volume": 22693756,
+      "volume": 22694814,
       "volume_fmt": "22.69M",
       "market_cap": 498862340839,
       "market_cap_fmt": "498.86B",
       "52w_high": 212.94,
       "52w_low": 106.37,
       "pe_ratio": 80.6812,
-      "iv": 39.0,
+      "iv": 45.0,
       "beta": 1.637
     },
     "SOUN": {
@@ -327,14 +327,14 @@
       "price": 2.83,
       "prev_close": 2.75,
       "change_pct": 2.91,
-      "volume": 16974543,
-      "volume_fmt": "16.97M",
+      "volume": 16976678,
+      "volume_fmt": "16.98M",
       "market_cap": 1382153310,
       "market_cap_fmt": "1.38B",
       "52w_high": 12.31,
       "52w_low": 2.24,
       "pe_ratio": -44.6866,
-      "iv": 79.7,
+      "iv": 92.2,
       "beta": 3.051
     },
     "SMCI": {
@@ -343,14 +343,14 @@
       "price": 26.45,
       "prev_close": 26.17,
       "change_pct": 1.07,
-      "volume": 39266185,
+      "volume": 39268542,
       "volume_fmt": "39.27M",
       "market_cap": 17436564360,
       "market_cap_fmt": "17.44B",
       "52w_high": 51.4,
       "52w_low": 19.48,
       "pe_ratio": 3.8085,
-      "iv": 57.0,
+      "iv": 65.8,
       "beta": 2.27
     },
     "IONQ": {
@@ -359,14 +359,14 @@
       "price": 36.23,
       "prev_close": 36.63,
       "change_pct": -1.09,
-      "volume": 26951098,
-      "volume_fmt": "26.95M",
+      "volume": 26955384,
+      "volume_fmt": "26.96M",
       "market_cap": 16770210880,
       "market_cap_fmt": "16.77B",
       "52w_high": 73.65,
       "52w_low": 20.28,
       "pe_ratio": -25.1466,
-      "iv": 78.0,
+      "iv": 90.0,
       "beta": 3.424
     },
     "RGTI": {
@@ -375,14 +375,14 @@
       "price": 12.78,
       "prev_close": 13.51,
       "change_pct": -5.4,
-      "volume": 18655781,
+      "volume": 18661120,
       "volume_fmt": "18.66M",
       "market_cap": 4380766878,
       "market_cap_fmt": "4.38B",
       "52w_high": 28.06,
       "52w_low": 6.87,
       "pe_ratio": -58.3562,
-      "iv": 79.3,
+      "iv": 91.4,
       "beta": 2.229
     },
     "QUBT": {
@@ -391,14 +391,14 @@
       "price": 6.07,
       "prev_close": 6.185,
       "change_pct": -1.86,
-      "volume": 8078600,
+      "volume": 8079196,
       "volume_fmt": "8.08M",
       "market_cap": 1377475810,
       "market_cap_fmt": "1.38B",
       "52w_high": 14.45,
       "52w_low": 3.98,
       "pe_ratio": -19.7933,
-      "iv": 80.5,
+      "iv": 93.0,
       "beta": 3.979
     },
     "IBM": {
@@ -414,7 +414,7 @@
       "52w_high": 332.46,
       "52w_low": 199.19,
       "pe_ratio": 21.2266,
-      "iv": 35.3,
+      "iv": 40.8,
       "beta": 0.777
     },
     "QBTS": {
@@ -423,14 +423,14 @@
       "price": 10.49,
       "prev_close": 10.46,
       "change_pct": 0.29,
-      "volume": 17896257,
+      "volume": 17897820,
       "volume_fmt": "17.90M",
       "market_cap": 3986860709,
       "market_cap_fmt": "3.99B",
       "52w_high": 32.39,
       "52w_low": 6.075,
       "pe_ratio": -26.7452,
-      "iv": 87.9,
+      "iv": 101.6,
       "beta": 2.414
     },
     "ARQQ": {
@@ -446,7 +446,7 @@
       "52w_high": 30.98,
       "52w_low": 8.91,
       "pe_ratio": -19.283,
-      "iv": 121.3,
+      "iv": 123.6,
       "beta": 2.959
     },
     "SOXX": {
@@ -455,14 +455,14 @@
       "price": 147.52,
       "prev_close": 148.49,
       "change_pct": -0.65,
-      "volume": 35623856,
-      "volume_fmt": "35.62M",
+      "volume": 35626692,
+      "volume_fmt": "35.63M",
       "market_cap": 0,
       "market_cap_fmt": "0",
       "52w_high": 218.65,
       "52w_low": 100.37,
       "pe_ratio": 25.4906,
-      "iv": 41.9,
+      "iv": 48.3,
       "beta": null
     },
     "SMH": {
@@ -471,14 +471,14 @@
       "price": 465.93,
       "prev_close": 470.29,
       "change_pct": -0.93,
-      "volume": 10257948,
+      "volume": 10258250,
       "volume_fmt": "10.26M",
       "market_cap": 0,
       "market_cap_fmt": "0",
       "52w_high": 671.83,
       "52w_low": 357.77,
       "pe_ratio": 30.2943,
-      "iv": 16.6,
+      "iv": 50.0,
       "beta": null
     },
     "AIQ": {
@@ -494,7 +494,7 @@
       "52w_high": 70.26,
       "52w_low": 44.46,
       "pe_ratio": 20.9225,
-      "iv": 37.9,
+      "iv": 38.7,
       "beta": null
     },
     "QTUM": {
@@ -510,30 +510,30 @@
       "52w_high": 170.0,
       "52w_low": 101.41,
       "pe_ratio": 22.4244,
-      "iv": 42.8,
+      "iv": 43.6,
       "beta": null
     }
   },
   "options": [
     {
       "ticker": "NVDA",
-      "expiry": "2026-12-21",
-      "call_vol": 1596208,
-      "put_vol": 920983,
-      "call_oi": 221087,
-      "put_oi": 94935,
-      "pcr": 0.577,
-      "iv": 9.4
+      "expiry": "2026-12-23",
+      "call_vol": 262257,
+      "put_vol": 188475,
+      "call_oi": 99419,
+      "put_oi": 37040,
+      "pcr": 0.719,
+      "iv": 52.5
     },
     {
       "ticker": "AMD",
-      "expiry": "2026-12-21",
-      "call_vol": 167884,
-      "put_vol": 125088,
-      "call_oi": 19327,
-      "put_oi": 16281,
-      "pcr": 0.745,
-      "iv": 3.4
+      "expiry": "2026-12-23",
+      "call_vol": 20480,
+      "put_vol": 18398,
+      "call_oi": 11330,
+      "put_oi": 13318,
+      "pcr": 0.898,
+      "iv": 64.2
     },
     {
       "ticker": "INTC",
@@ -543,7 +543,7 @@
       "call_oi": 66077,
       "put_oi": 41072,
       "pcr": 0.588,
-      "iv": 55.6
+      "iv": 64.3
     },
     {
       "ticker": "TSM",
@@ -553,7 +553,7 @@
       "call_oi": 23217,
       "put_oi": 20206,
       "pcr": 0.564,
-      "iv": 36.6
+      "iv": 42.3
     },
     {
       "ticker": "ASML",
@@ -563,27 +563,27 @@
       "call_oi": 6347,
       "put_oi": 5570,
       "pcr": 1.129,
-      "iv": 39.4
+      "iv": 45.5
     },
     {
       "ticker": "AVGO",
-      "expiry": "2026-12-21",
-      "call_vol": 109799,
-      "put_vol": 43654,
-      "call_oi": 14492,
-      "put_oi": 11589,
-      "pcr": 0.398,
-      "iv": 2.2
+      "expiry": "2026-12-23",
+      "call_vol": 18488,
+      "put_vol": 10070,
+      "call_oi": 3954,
+      "put_oi": 2820,
+      "pcr": 0.545,
+      "iv": 44.9
     },
     {
       "ticker": "MU",
-      "expiry": "2026-12-21",
-      "call_vol": 481596,
-      "put_vol": 259377,
-      "call_oi": 42793,
-      "put_oi": 26857,
-      "pcr": 0.539,
-      "iv": 4.5
+      "expiry": "2026-12-23",
+      "call_vol": 87576,
+      "put_vol": 48448,
+      "call_oi": 17781,
+      "put_oi": 15765,
+      "pcr": 0.553,
+      "iv": 65.0
     },
     {
       "ticker": "QCOM",
@@ -593,7 +593,7 @@
       "call_oi": 29902,
       "put_oi": 11272,
       "pcr": 0.94,
-      "iv": 43.9
+      "iv": 50.7
     },
     {
       "ticker": "AMAT",
@@ -603,7 +603,7 @@
       "call_oi": 10177,
       "put_oi": 4614,
       "pcr": 0.571,
-      "iv": 53.9
+      "iv": 62.2
     },
     {
       "ticker": "LRCX",
@@ -613,47 +613,47 @@
       "call_oi": 10681,
       "put_oi": 4084,
       "pcr": 1.106,
-      "iv": 51.3
+      "iv": 59.3
     },
     {
       "ticker": "MSFT",
-      "expiry": "2026-12-21",
-      "call_vol": 118593,
-      "put_vol": 70094,
-      "call_oi": 9737,
-      "put_oi": 10072,
-      "pcr": 0.591,
-      "iv": 4.1
+      "expiry": "2026-12-23",
+      "call_vol": 23234,
+      "put_vol": 10468,
+      "call_oi": 7161,
+      "put_oi": 5010,
+      "pcr": 0.451,
+      "iv": 31.3
     },
     {
       "ticker": "GOOGL",
-      "expiry": "2026-12-21",
-      "call_vol": 211859,
-      "put_vol": 122493,
-      "call_oi": 14209,
-      "put_oi": 5599,
-      "pcr": 0.578,
-      "iv": 5.3
+      "expiry": "2026-12-23",
+      "call_vol": 40191,
+      "put_vol": 20516,
+      "call_oi": 5687,
+      "put_oi": 3345,
+      "pcr": 0.51,
+      "iv": 33.5
     },
     {
       "ticker": "META",
-      "expiry": "2026-12-21",
-      "call_vol": 175987,
-      "put_vol": 93358,
-      "call_oi": 11488,
-      "put_oi": 8302,
-      "pcr": 0.53,
-      "iv": 3.0
+      "expiry": "2026-12-23",
+      "call_vol": 28858,
+      "put_vol": 17706,
+      "call_oi": 5842,
+      "put_oi": 5144,
+      "pcr": 0.614,
+      "iv": 36.4
     },
     {
       "ticker": "AMZN",
-      "expiry": "2026-12-21",
-      "call_vol": 136446,
-      "put_vol": 72725,
-      "call_oi": 8600,
-      "put_oi": 10853,
-      "pcr": 0.533,
-      "iv": 1.9
+      "expiry": "2026-12-23",
+      "call_vol": 35901,
+      "put_vol": 14230,
+      "call_oi": 7543,
+      "put_oi": 3519,
+      "pcr": 0.396,
+      "iv": 27.4
     },
     {
       "ticker": "ORCL",
@@ -663,7 +663,7 @@
       "call_oi": 69135,
       "put_oi": 45297,
       "pcr": 0.513,
-      "iv": 48.5
+      "iv": 53.8
     },
     {
       "ticker": "PLTR",
@@ -673,7 +673,7 @@
       "call_oi": 62751,
       "put_oi": 27540,
       "pcr": 0.431,
-      "iv": 39.0
+      "iv": 45.0
     },
     {
       "ticker": "SOUN",
@@ -683,7 +683,7 @@
       "call_oi": 6880,
       "put_oi": 1314,
       "pcr": 0.061,
-      "iv": 79.7
+      "iv": 92.2
     },
     {
       "ticker": "SMCI",
@@ -693,7 +693,7 @@
       "call_oi": 41074,
       "put_oi": 18864,
       "pcr": 0.467,
-      "iv": 57.0
+      "iv": 65.8
     },
     {
       "ticker": "IONQ",
@@ -703,7 +703,7 @@
       "call_oi": 18906,
       "put_oi": 12546,
       "pcr": 0.342,
-      "iv": 78.0
+      "iv": 90.0
     },
     {
       "ticker": "RGTI",
@@ -713,7 +713,7 @@
       "call_oi": 12333,
       "put_oi": 9475,
       "pcr": 0.368,
-      "iv": 79.3
+      "iv": 91.4
     },
     {
       "ticker": "QUBT",
@@ -723,7 +723,7 @@
       "call_oi": 13894,
       "put_oi": 13670,
       "pcr": 0.978,
-      "iv": 80.5
+      "iv": 93.0
     },
     {
       "ticker": "IBM",
@@ -733,7 +733,7 @@
       "call_oi": 7318,
       "put_oi": 5441,
       "pcr": 0.131,
-      "iv": 35.3
+      "iv": 40.8
     },
     {
       "ticker": "QBTS",
@@ -743,7 +743,7 @@
       "call_oi": 8631,
       "put_oi": 3431,
       "pcr": 0.272,
-      "iv": 87.9
+      "iv": 101.6
     },
     {
       "ticker": "ARQQ",
@@ -753,7 +753,7 @@
       "call_oi": 8471,
       "put_oi": 4036,
       "pcr": 0.566,
-      "iv": 121.3
+      "iv": 123.6
     },
     {
       "ticker": "SOXX",
@@ -763,17 +763,17 @@
       "call_oi": 37086,
       "put_oi": 34756,
       "pcr": 1.169,
-      "iv": 41.9
+      "iv": 48.3
     },
     {
       "ticker": "SMH",
-      "expiry": "2026-12-21",
-      "call_vol": 7837,
-      "put_vol": 13344,
-      "call_oi": 9935,
-      "put_oi": 95437,
-      "pcr": 1.703,
-      "iv": 16.6
+      "expiry": "2026-12-23",
+      "call_vol": 2154,
+      "put_vol": 84411,
+      "call_oi": 3076,
+      "put_oi": 89538,
+      "pcr": 39.188,
+      "iv": 50.0
     },
     {
       "ticker": "AIQ",
@@ -783,7 +783,7 @@
       "call_oi": 2925,
       "put_oi": 3985,
       "pcr": 1.701,
-      "iv": 37.9
+      "iv": 38.7
     },
     {
       "ticker": "QTUM",
@@ -793,136 +793,10 @@
       "call_oi": 3193,
       "put_oi": 720,
       "pcr": 0.298,
-      "iv": 42.8
+      "iv": 43.6
     }
   ],
   "unusual_activity": [
-    {
-      "ticker": "META",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 720.0,
-      "volume": 20245,
-      "oi": 1,
-      "ratio": 20245.0,
-      "iv": 4.8,
-      "last": 0.07,
-      "bid": 0.07,
-      "ask": 0.07,
-      "in_money": false
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 292.5,
-      "volume": 16122,
-      "oi": 1,
-      "ratio": 16122.0,
-      "iv": 20.9,
-      "last": 2.59,
-      "bid": 2.19,
-      "ask": 2.77,
-      "in_money": true
-    },
-    {
-      "ticker": "META",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 722.5,
-      "volume": 14814,
-      "oi": 1,
-      "ratio": 14814.0,
-      "iv": 6.2,
-      "last": 0.88,
-      "bid": 0.4,
-      "ask": 0.94,
-      "in_money": true
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 287.5,
-      "volume": 36171,
-      "oi": 3,
-      "ratio": 12057.0,
-      "iv": 8.6,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "AVGO",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 392.5,
-      "volume": 7577,
-      "oi": 1,
-      "ratio": 7577.0,
-      "iv": 16.4,
-      "last": 0.03,
-      "bid": 0.0,
-      "ask": 0.02,
-      "in_money": false
-    },
-    {
-      "ticker": "META",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 730.0,
-      "volume": 7205,
-      "oi": 1,
-      "ratio": 7205.0,
-      "iv": 31.2,
-      "last": 7.23,
-      "bid": 5.95,
-      "ask": 9.4,
-      "in_money": true
-    },
-    {
-      "ticker": "META",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 725.0,
-      "volume": 18781,
-      "oi": 3,
-      "ratio": 6260.33,
-      "iv": 18.6,
-      "last": 2.6,
-      "bid": 2.08,
-      "ask": 4.25,
-      "in_money": true
-    },
-    {
-      "ticker": "AVGO",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 395.0,
-      "volume": 5646,
-      "oi": 1,
-      "ratio": 5646.0,
-      "iv": 14.8,
-      "last": 0.01,
-      "bid": 0.01,
-      "ask": 0.08,
-      "in_money": false
-    },
-    {
-      "ticker": "MSFT",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 462.5,
-      "volume": 10586,
-      "oi": 2,
-      "ratio": 5293.0,
-      "iv": 19.4,
-      "last": 3.9,
-      "bid": 2.84,
-      "ask": 4.3,
-      "in_money": true
-    },
     {
       "ticker": "PLTR",
       "type": "PUT",
@@ -931,25 +805,11 @@
       "volume": 3745,
       "oi": 1,
       "ratio": 3745.0,
-      "iv": 37.7,
+      "iv": 43.6,
       "last": 3.45,
       "bid": 3.4,
       "ask": 3.5,
       "in_money": true
-    },
-    {
-      "ticker": "AVGO",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 390.0,
-      "volume": 10020,
-      "oi": 3,
-      "ratio": 3340.0,
-      "iv": 19.5,
-      "last": 0.04,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
     },
     {
       "ticker": "MU",
@@ -959,39 +819,11 @@
       "volume": 2383,
       "oi": 1,
       "ratio": 2383.0,
-      "iv": 157.8,
+      "iv": 192.2,
       "last": 0.01,
       "bid": 0.0,
       "ask": 0.03,
       "in_money": false
-    },
-    {
-      "ticker": "AMZN",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 267.5,
-      "volume": 35447,
-      "oi": 18,
-      "ratio": 1969.28,
-      "iv": 7.6,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "MSFT",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 460.0,
-      "volume": 21546,
-      "oi": 16,
-      "ratio": 1346.62,
-      "iv": 8.7,
-      "last": 1.29,
-      "bid": 0.86,
-      "ask": 1.6,
-      "in_money": true
     },
     {
       "ticker": "MU",
@@ -1001,39 +833,11 @@
       "volume": 6472,
       "oi": 5,
       "ratio": 1294.4,
-      "iv": 275.0,
+      "iv": 334.4,
       "last": 0.01,
       "bid": 0.0,
       "ask": 0.03,
       "in_money": false
-    },
-    {
-      "ticker": "META",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 715.0,
-      "volume": 4431,
-      "oi": 4,
-      "ratio": 1107.75,
-      "iv": 8.4,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 297.5,
-      "volume": 1038,
-      "oi": 1,
-      "ratio": 1038.0,
-      "iv": 44.9,
-      "last": 7.1,
-      "bid": 6.95,
-      "ask": 7.85,
-      "in_money": true
     },
     {
       "ticker": "MU",
@@ -1043,7 +847,7 @@
       "volume": 1000,
       "oi": 1,
       "ratio": 1000.0,
-      "iv": 189.3,
+      "iv": 231.6,
       "last": 0.01,
       "bid": 0.0,
       "ask": 0.24,
@@ -1057,24 +861,10 @@
       "volume": 986,
       "oi": 1,
       "ratio": 986.0,
-      "iv": 29.8,
+      "iv": 36.5,
       "last": 6.55,
       "bid": 6.35,
       "ask": 6.6,
-      "in_money": false
-    },
-    {
-      "ticker": "AVGO",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 387.5,
-      "volume": 4926,
-      "oi": 5,
-      "ratio": 985.2,
-      "iv": 23.8,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
       "in_money": false
     },
     {
@@ -1085,7 +875,7 @@
       "volume": 900,
       "oi": 1,
       "ratio": 900.0,
-      "iv": 407.2,
+      "iv": 470.1,
       "last": 150.46,
       "bid": 149.95,
       "ask": 152.55,
@@ -1099,7 +889,7 @@
       "volume": 886,
       "oi": 1,
       "ratio": 886.0,
-      "iv": 32.3,
+      "iv": 39.5,
       "last": 10.2,
       "bid": 10.2,
       "ask": 11.2,
@@ -1113,7 +903,7 @@
       "volume": 4303,
       "oi": 5,
       "ratio": 860.6,
-      "iv": 27.8,
+      "iv": 34.1,
       "last": 1.57,
       "bid": 1.58,
       "ask": 1.77,
@@ -1127,39 +917,11 @@
       "volume": 1653,
       "oi": 2,
       "ratio": 826.5,
-      "iv": 32.9,
+      "iv": 40.2,
       "last": 12.12,
       "bid": 11.75,
       "ask": 12.9,
       "in_money": true
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 285.0,
-      "volume": 13035,
-      "oi": 16,
-      "ratio": 814.69,
-      "iv": 15.2,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 290.0,
-      "volume": 44829,
-      "oi": 58,
-      "ratio": 772.91,
-      "iv": 5.9,
-      "last": 0.26,
-      "bid": 0.19,
-      "ask": 0.28,
-      "in_money": false
     },
     {
       "ticker": "META",
@@ -1169,24 +931,10 @@
       "volume": 1414,
       "oi": 2,
       "ratio": 707.0,
-      "iv": 31.3,
+      "iv": 38.3,
       "last": 9.0,
       "bid": 8.8,
       "ask": 9.5,
-      "in_money": true
-    },
-    {
-      "ticker": "AMZN",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 270.0,
-      "volume": 4681,
-      "oi": 7,
-      "ratio": 668.71,
-      "iv": 7.9,
-      "last": 0.62,
-      "bid": 0.48,
-      "ask": 0.66,
       "in_money": true
     },
     {
@@ -1197,53 +945,11 @@
       "volume": 625,
       "oi": 1,
       "ratio": 625.0,
-      "iv": 40.7,
+      "iv": 49.8,
       "last": 1.26,
       "bid": 1.31,
       "ask": 1.65,
       "in_money": false
-    },
-    {
-      "ticker": "AMZN",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 265.0,
-      "volume": 28230,
-      "oi": 46,
-      "ratio": 613.7,
-      "iv": 14.8,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "MSFT",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 467.5,
-      "volume": 15837,
-      "oi": 26,
-      "ratio": 609.12,
-      "iv": 15.0,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "MSFT",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 465.0,
-      "volume": 10775,
-      "oi": 18,
-      "ratio": 598.61,
-      "iv": 27.3,
-      "last": 6.15,
-      "bid": 4.75,
-      "ask": 6.85,
-      "in_money": true
     },
     {
       "ticker": "AVGO",
@@ -1253,24 +959,10 @@
       "volume": 551,
       "oi": 1,
       "ratio": 551.0,
-      "iv": 39.1,
+      "iv": 47.9,
       "last": 3.45,
       "bid": 3.25,
       "ask": 3.55,
-      "in_money": false
-    },
-    {
-      "ticker": "META",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 717.5,
-      "volume": 8801,
-      "oi": 16,
-      "ratio": 550.06,
-      "iv": 9.8,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.15,
       "in_money": false
     },
     {
@@ -1281,7 +973,7 @@
       "volume": 523,
       "oi": 1,
       "ratio": 523.0,
-      "iv": 29.9,
+      "iv": 36.6,
       "last": 5.56,
       "bid": 5.35,
       "ask": 5.55,
@@ -1295,38 +987,10 @@
       "volume": 1031,
       "oi": 2,
       "ratio": 515.5,
-      "iv": 34.3,
+      "iv": 42.0,
       "last": 4.41,
       "bid": 3.5,
       "ask": 4.9,
-      "in_money": true
-    },
-    {
-      "ticker": "AVGO",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 400.0,
-      "volume": 476,
-      "oi": 1,
-      "ratio": 476.0,
-      "iv": 7.7,
-      "last": 0.66,
-      "bid": 0.0,
-      "ask": 0.75,
-      "in_money": true
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 295.0,
-      "volume": 8039,
-      "oi": 17,
-      "ratio": 472.88,
-      "iv": 33.1,
-      "last": 4.75,
-      "bid": 4.35,
-      "ask": 5.3,
       "in_money": true
     },
     {
@@ -1337,52 +1001,10 @@
       "volume": 5000,
       "oi": 11,
       "ratio": 454.55,
-      "iv": 24.2,
+      "iv": 29.6,
       "last": 2.83,
       "bid": 2.49,
       "ask": 2.46,
-      "in_money": false
-    },
-    {
-      "ticker": "NVDA",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 142.0,
-      "volume": 143621,
-      "oi": 326,
-      "ratio": 440.56,
-      "iv": 7.7,
-      "last": 0.52,
-      "bid": 0.51,
-      "ask": 0.61,
-      "in_money": true
-    },
-    {
-      "ticker": "NVDA",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 143.0,
-      "volume": 60398,
-      "oi": 151,
-      "ratio": 399.99,
-      "iv": 22.1,
-      "last": 1.3,
-      "bid": 1.32,
-      "ask": 1.71,
-      "in_money": true
-    },
-    {
-      "ticker": "MU",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 790.0,
-      "volume": 58465,
-      "oi": 147,
-      "ratio": 397.72,
-      "iv": 9.8,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
       "in_money": false
     },
     {
@@ -1393,7 +1015,7 @@
       "volume": 5398,
       "oi": 14,
       "ratio": 385.57,
-      "iv": 43.4,
+      "iv": 51.7,
       "last": 2.94,
       "bid": 2.98,
       "ask": 3.1,
@@ -1407,24 +1029,10 @@
       "volume": 11766,
       "oi": 34,
       "ratio": 346.06,
-      "iv": 36.6,
+      "iv": 42.2,
       "last": 0.35,
       "bid": 0.36,
       "ask": 0.38,
-      "in_money": false
-    },
-    {
-      "ticker": "MU",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 810.0,
-      "volume": 46770,
-      "oi": 146,
-      "ratio": 320.34,
-      "iv": 9.8,
-      "last": 0.01,
-      "bid": 0.01,
-      "ask": 0.01,
       "in_money": false
     },
     {
@@ -1435,7 +1043,7 @@
       "volume": 6692,
       "oi": 21,
       "ratio": 318.67,
-      "iv": 190.6,
+      "iv": 234.4,
       "last": 0.01,
       "bid": 0.0,
       "ask": 0.03,
@@ -1449,81 +1057,11 @@
       "volume": 904,
       "oi": 3,
       "ratio": 301.33,
-      "iv": 53.7,
+      "iv": 56.4,
       "last": 1.01,
       "bid": 0.94,
       "ask": 1.08,
       "in_money": true
-    },
-    {
-      "ticker": "AMD",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 495.0,
-      "volume": 21070,
-      "oi": 71,
-      "ratio": 296.76,
-      "iv": 15.6,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "MU",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 805.0,
-      "volume": 44575,
-      "oi": 151,
-      "ratio": 295.2,
-      "iv": 8.3,
-      "last": 0.12,
-      "bid": 0.02,
-      "ask": 0.12,
-      "in_money": false
-    },
-    {
-      "ticker": "NVDA",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 141.0,
-      "volume": 244801,
-      "oi": 924,
-      "ratio": 264.94,
-      "iv": 4.1,
-      "last": 0.01,
-      "bid": 0.01,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "META",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 735.0,
-      "volume": 26152,
-      "oi": 101,
-      "ratio": 258.93,
-      "iv": 13.1,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 292.5,
-      "volume": 42923,
-      "oi": 168,
-      "ratio": 255.49,
-      "iv": 7.6,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
     },
     {
       "ticker": "IBM",
@@ -1533,25 +1071,11 @@
       "volume": 246,
       "oi": 1,
       "ratio": 246.0,
-      "iv": 287.9,
+      "iv": 332.4,
       "last": 130.22,
       "bid": 130.6,
       "ask": 133.1,
       "in_money": true
-    },
-    {
-      "ticker": "NVDA",
-      "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 139.0,
-      "volume": 73294,
-      "oi": 306,
-      "ratio": 239.52,
-      "iv": 16.4,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
     },
     {
       "ticker": "PLTR",
@@ -1561,7 +1085,7 @@
       "volume": 1411,
       "oi": 6,
       "ratio": 235.17,
-      "iv": 38.3,
+      "iv": 40.1,
       "last": 4.45,
       "bid": 4.3,
       "ask": 4.5,
@@ -1575,24 +1099,10 @@
       "volume": 12734,
       "oi": 55,
       "ratio": 231.53,
-      "iv": 41.6,
+      "iv": 50.9,
       "last": 1.13,
       "bid": 1.11,
       "ask": 1.11,
-      "in_money": false
-    },
-    {
-      "ticker": "MU",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 820.0,
-      "volume": 38906,
-      "oi": 177,
-      "ratio": 219.81,
-      "iv": 18.0,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
       "in_money": false
     },
     {
@@ -1603,7 +1113,7 @@
       "volume": 211,
       "oi": 1,
       "ratio": 211.0,
-      "iv": 69.5,
+      "iv": 80.5,
       "last": 0.02,
       "bid": 0.01,
       "ask": 0.03,
@@ -1617,25 +1127,11 @@
       "volume": 2172,
       "oi": 11,
       "ratio": 197.45,
-      "iv": 25.0,
+      "iv": 30.6,
       "last": 4.15,
       "bid": 4.45,
       "ask": 4.8,
       "in_money": true
-    },
-    {
-      "ticker": "AMZN",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 272.5,
-      "volume": 26338,
-      "oi": 143,
-      "ratio": 184.18,
-      "iv": 9.8,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
     },
     {
       "ticker": "GOOGL",
@@ -1645,7 +1141,7 @@
       "volume": 891,
       "oi": 5,
       "ratio": 178.2,
-      "iv": 36.1,
+      "iv": 44.1,
       "last": 0.03,
       "bid": 0.02,
       "ask": 0.04,
@@ -1659,24 +1155,10 @@
       "volume": 710,
       "oi": 4,
       "ratio": 177.5,
-      "iv": 34.8,
+      "iv": 42.6,
       "last": 4.2,
       "bid": 4.25,
       "ask": 6.6,
-      "in_money": true
-    },
-    {
-      "ticker": "META",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 557.5,
-      "volume": 347,
-      "oi": 2,
-      "ratio": 173.5,
-      "iv": 269.5,
-      "last": 166.14,
-      "bid": 163.65,
-      "ask": 168.65,
       "in_money": true
     },
     {
@@ -1687,7 +1169,7 @@
       "volume": 18024,
       "oi": 104,
       "ratio": 173.31,
-      "iv": 41.2,
+      "iv": 50.4,
       "last": 1.92,
       "bid": 1.89,
       "ask": 1.89,
@@ -1701,38 +1183,24 @@
       "volume": 3094,
       "oi": 19,
       "ratio": 162.84,
-      "iv": 39.6,
+      "iv": 45.8,
       "last": 1.55,
       "bid": 1.6,
       "ask": 1.59,
       "in_money": false
     },
     {
-      "ticker": "META",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 560.0,
-      "volume": 306,
-      "oi": 2,
-      "ratio": 153.0,
-      "iv": 264.6,
-      "last": 163.01,
-      "bid": 161.1,
-      "ask": 166.15,
-      "in_money": true
-    },
-    {
-      "ticker": "AVGO",
+      "ticker": "GOOGL",
       "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 385.0,
-      "volume": 5587,
-      "oi": 37,
-      "ratio": 151.0,
-      "iv": 28.1,
+      "expiry": "2026-12-24",
+      "strike": 155.0,
+      "volume": 3114,
+      "oi": 20,
+      "ratio": 155.7,
+      "iv": 278.1,
       "last": 0.01,
       "bid": 0.0,
-      "ask": 0.01,
+      "ask": 0.22,
       "in_money": false
     },
     {
@@ -1743,25 +1211,11 @@
       "volume": 902,
       "oi": 6,
       "ratio": 150.33,
-      "iv": 325.0,
+      "iv": 375.4,
       "last": 145.5,
       "bid": 145.55,
       "ask": 148.05,
       "in_money": true
-    },
-    {
-      "ticker": "GOOGL",
-      "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 297.5,
-      "volume": 34760,
-      "oi": 245,
-      "ratio": 141.88,
-      "iv": 20.3,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
-      "in_money": false
     },
     {
       "ticker": "GOOGL",
@@ -1771,7 +1225,7 @@
       "volume": 282,
       "oi": 2,
       "ratio": 141.0,
-      "iv": 36.4,
+      "iv": 44.6,
       "last": 8.0,
       "bid": 6.9,
       "ask": 8.6,
@@ -1785,201 +1239,747 @@
       "volume": 546,
       "oi": 4,
       "ratio": 136.5,
-      "iv": 28.8,
+      "iv": 35.3,
       "last": 6.1,
       "bid": 5.05,
       "ask": 6.9,
       "in_money": true
     },
     {
-      "ticker": "META",
+      "ticker": "AMZN",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 262.5,
+      "volume": 1565,
+      "oi": 12,
+      "ratio": 130.42,
+      "iv": 32.1,
+      "last": 0.36,
+      "bid": 0.35,
+      "ask": 0.41,
+      "in_money": false
+    },
+    {
+      "ticker": "IBM",
       "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 555.0,
-      "volume": 273,
+      "expiry": "2026-12-24",
+      "strike": 155.0,
+      "volume": 260,
       "oi": 2,
-      "ratio": 136.5,
-      "iv": 234.2,
-      "last": 169.74,
-      "bid": 166.45,
-      "ask": 169.4,
+      "ratio": 130.0,
+      "iv": 304.1,
+      "last": 125.18,
+      "bid": 124.95,
+      "ask": 128.55,
       "in_money": true
+    },
+    {
+      "ticker": "MU",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 810.0,
+      "volume": 5441,
+      "oi": 42,
+      "ratio": 129.55,
+      "iv": 65.6,
+      "last": 11.15,
+      "bid": 10.6,
+      "ask": 11.6,
+      "in_money": false
+    },
+    {
+      "ticker": "PLTR",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 200.0,
+      "volume": 8229,
+      "oi": 69,
+      "ratio": 119.26,
+      "iv": 46.8,
+      "last": 0.97,
+      "bid": 1.01,
+      "ask": 1.01,
+      "in_money": false
+    },
+    {
+      "ticker": "AMZN",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 267.5,
+      "volume": 2616,
+      "oi": 23,
+      "ratio": 113.74,
+      "iv": 30.1,
+      "last": 1.4,
+      "bid": 1.31,
+      "ask": 1.48,
+      "in_money": false
+    },
+    {
+      "ticker": "MSFT",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 455.0,
+      "volume": 893,
+      "oi": 8,
+      "ratio": 111.62,
+      "iv": 28.5,
+      "last": 2.43,
+      "bid": 2.2,
+      "ask": 2.25,
+      "in_money": false
     },
     {
       "ticker": "AMD",
       "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 505.0,
-      "volume": 2382,
-      "oi": 18,
-      "ratio": 132.33,
-      "iv": 18.2,
-      "last": 1.32,
-      "bid": 0.23,
-      "ask": 1.95,
+      "expiry": "2026-12-23",
+      "strike": 497.5,
+      "volume": 1212,
+      "oi": 11,
+      "ratio": 110.18,
+      "iv": 67.4,
+      "last": 6.25,
+      "bid": 6.1,
+      "ask": 7.3,
+      "in_money": false
+    },
+    {
+      "ticker": "AMZN",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 265.0,
+      "volume": 3142,
+      "oi": 29,
+      "ratio": 108.34,
+      "iv": 30.7,
+      "last": 0.75,
+      "bid": 0.8,
+      "ask": 0.78,
+      "in_money": false
+    },
+    {
+      "ticker": "MU",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 790.0,
+      "volume": 5503,
+      "oi": 56,
+      "ratio": 98.27,
+      "iv": 65.2,
+      "last": 21.03,
+      "bid": 20.15,
+      "ask": 21.5,
       "in_money": true
+    },
+    {
+      "ticker": "AVGO",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 382.5,
+      "volume": 280,
+      "oi": 3,
+      "ratio": 93.33,
+      "iv": 50.6,
+      "last": 0.75,
+      "bid": 0.73,
+      "ask": 0.98,
+      "in_money": false
+    },
+    {
+      "ticker": "PLTR",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 205.0,
+      "volume": 6620,
+      "oi": 71,
+      "ratio": 93.24,
+      "iv": 44.3,
+      "last": 2.31,
+      "bid": 2.31,
+      "ask": 2.38,
+      "in_money": false
+    },
+    {
+      "ticker": "NVDA",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 144.0,
+      "volume": 2977,
+      "oi": 32,
+      "ratio": 93.03,
+      "iv": 51.9,
+      "last": 3.65,
+      "bid": 3.6,
+      "ask": 3.8,
+      "in_money": true
+    },
+    {
+      "ticker": "IONQ",
+      "type": "CALL",
+      "expiry": "2026-12-24",
+      "strike": 37.5,
+      "volume": 454,
+      "oi": 5,
+      "ratio": 90.8,
+      "iv": 89.3,
+      "last": 0.6,
+      "bid": 0.53,
+      "ask": 0.79,
+      "in_money": false
+    },
+    {
+      "ticker": "AMD",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 510.0,
+      "volume": 450,
+      "oi": 5,
+      "ratio": 90.0,
+      "iv": 68.2,
+      "last": 11.9,
+      "bid": 11.85,
+      "ask": 14.05,
+      "in_money": true
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 285.0,
+      "volume": 2901,
+      "oi": 34,
+      "ratio": 85.32,
+      "iv": 33.8,
+      "last": 0.94,
+      "bid": 0.68,
+      "ask": 1.0,
+      "in_money": false
+    },
+    {
+      "ticker": "NVDA",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 149.0,
+      "volume": 3839,
+      "oi": 47,
+      "ratio": 81.68,
+      "iv": 60.4,
+      "last": 8.8,
+      "bid": 7.55,
+      "ask": 7.95,
+      "in_money": true
+    },
+    {
+      "ticker": "IONQ",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 33.5,
+      "volume": 236,
+      "oi": 3,
+      "ratio": 78.67,
+      "iv": 87.5,
+      "last": 0.22,
+      "bid": 0.17,
+      "ask": 0.3,
+      "in_money": false
+    },
+    {
+      "ticker": "AVGO",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 410.0,
+      "volume": 2660,
+      "oi": 34,
+      "ratio": 78.24,
+      "iv": 45.0,
+      "last": 1.85,
+      "bid": 1.1,
+      "ask": 1.75,
+      "in_money": false
+    },
+    {
+      "ticker": "PLTR",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 210.0,
+      "volume": 2100,
+      "oi": 27,
+      "ratio": 77.78,
+      "iv": 43.2,
+      "last": 4.9,
+      "bid": 4.75,
+      "ask": 4.95,
+      "in_money": true
+    },
+    {
+      "ticker": "PLTR",
+      "type": "CALL",
+      "expiry": "2026-12-24",
+      "strike": 212.5,
+      "volume": 12046,
+      "oi": 165,
+      "ratio": 73.01,
+      "iv": 42.8,
+      "last": 1.21,
+      "bid": 1.17,
+      "ask": 1.22,
+      "in_money": false
+    },
+    {
+      "ticker": "META",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 697.5,
+      "volume": 409,
+      "oi": 6,
+      "ratio": 68.17,
+      "iv": 39.1,
+      "last": 1.1,
+      "bid": 1.07,
+      "ask": 1.11,
+      "in_money": false
+    },
+    {
+      "ticker": "RGTI",
+      "type": "PUT",
+      "expiry": "2026-12-31",
+      "strike": 12.5,
+      "volume": 255,
+      "oi": 4,
+      "ratio": 63.75,
+      "iv": 87.7,
+      "last": 0.54,
+      "bid": 0.48,
+      "ask": 0.72,
+      "in_money": false
+    },
+    {
+      "ticker": "NVDA",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 142.0,
+      "volume": 11063,
+      "oi": 175,
+      "ratio": 63.22,
+      "iv": 50.4,
+      "last": 2.44,
+      "bid": 2.4,
+      "ask": 2.4,
+      "in_money": true
+    },
+    {
+      "ticker": "META",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 722.5,
+      "volume": 498,
+      "oi": 8,
+      "ratio": 62.25,
+      "iv": 36.4,
+      "last": 7.51,
+      "bid": 7.45,
+      "ask": 7.75,
+      "in_money": false
     },
     {
       "ticker": "SMH",
       "type": "PUT",
-      "expiry": "2026-12-21",
-      "strike": 462.5,
-      "volume": 1323,
-      "oi": 10,
-      "ratio": 132.3,
-      "iv": 11.5,
-      "last": 1.18,
-      "bid": 0.0,
-      "ask": 0.15,
+      "expiry": "2026-12-23",
+      "strike": 450.0,
+      "volume": 1094,
+      "oi": 18,
+      "ratio": 60.78,
+      "iv": 51.4,
+      "last": 1.31,
+      "bid": 1.11,
+      "ask": 1.7,
       "in_money": false
     },
     {
-      "ticker": "AMD",
+      "ticker": "SOUN",
       "type": "CALL",
-      "expiry": "2026-12-21",
-      "strike": 522.5,
-      "volume": 1703,
-      "oi": 13,
-      "ratio": 131.0,
-      "iv": 25.0,
-      "last": 0.01,
-      "bid": 0.0,
-      "ask": 0.01,
+      "expiry": "2026-12-31",
+      "strike": 2.0,
+      "volume": 303,
+      "oi": 5,
+      "ratio": 60.6,
+      "iv": 212.5,
+      "last": 0.86,
+      "bid": 0.67,
+      "ask": 0.9,
+      "in_money": true
+    },
+    {
+      "ticker": "META",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 740.0,
+      "volume": 5351,
+      "oi": 91,
+      "ratio": 58.8,
+      "iv": 35.9,
+      "last": 1.93,
+      "bid": 1.56,
+      "ask": 1.94,
       "in_money": false
+    },
+    {
+      "ticker": "AMZN",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 267.5,
+      "volume": 4945,
+      "oi": 89,
+      "ratio": 55.56,
+      "iv": 28.8,
+      "last": 1.81,
+      "bid": 1.76,
+      "ask": 1.86,
+      "in_money": false
+    },
+    {
+      "ticker": "META",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 745.0,
+      "volume": 1327,
+      "oi": 25,
+      "ratio": 53.08,
+      "iv": 36.4,
+      "last": 1.21,
+      "bid": 1.19,
+      "ask": 1.25,
+      "in_money": false
+    },
+    {
+      "ticker": "PLTR",
+      "type": "CALL",
+      "expiry": "2026-12-31",
+      "strike": 217.5,
+      "volume": 1463,
+      "oi": 28,
+      "ratio": 52.25,
+      "iv": 41.0,
+      "last": 1.73,
+      "bid": 1.68,
+      "ask": 1.97,
+      "in_money": false
+    },
+    {
+      "ticker": "AVGO",
+      "type": "CALL",
+      "expiry": "2026-12-24",
+      "strike": 412.5,
+      "volume": 359,
+      "oi": 7,
+      "ratio": 51.29,
+      "iv": 43.2,
+      "last": 1.69,
+      "bid": 1.77,
+      "ask": 1.91,
+      "in_money": false
+    },
+    {
+      "ticker": "META",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 725.0,
+      "volume": 718,
+      "oi": 14,
+      "ratio": 51.29,
+      "iv": 34.7,
+      "last": 10.25,
+      "bid": 10.0,
+      "ask": 10.4,
+      "in_money": true
+    },
+    {
+      "ticker": "PLTR",
+      "type": "PUT",
+      "expiry": "2026-12-31",
+      "strike": 200.0,
+      "volume": 2910,
+      "oi": 57,
+      "ratio": 51.05,
+      "iv": 41.3,
+      "last": 2.69,
+      "bid": 2.6,
+      "ask": 2.73,
+      "in_money": false
+    },
+    {
+      "ticker": "QBTS",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 10.5,
+      "volume": 713,
+      "oi": 14,
+      "ratio": 50.93,
+      "iv": 92.2,
+      "last": 0.29,
+      "bid": 0.28,
+      "ask": 0.43,
+      "in_money": true
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 300.0,
+      "volume": 11998,
+      "oi": 250,
+      "ratio": 47.99,
+      "iv": 35.3,
+      "last": 0.34,
+      "bid": 0.41,
+      "ask": 0.37,
+      "in_money": false
+    },
+    {
+      "ticker": "META",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 730.0,
+      "volume": 2203,
+      "oi": 48,
+      "ratio": 45.9,
+      "iv": 35.8,
+      "last": 4.5,
+      "bid": 4.35,
+      "ask": 4.5,
+      "in_money": false
+    },
+    {
+      "ticker": "META",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 695.0,
+      "volume": 863,
+      "oi": 19,
+      "ratio": 45.42,
+      "iv": 39.5,
+      "last": 0.92,
+      "bid": 0.85,
+      "ask": 0.89,
+      "in_money": false
+    },
+    {
+      "ticker": "META",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 700.0,
+      "volume": 1871,
+      "oi": 42,
+      "ratio": 44.55,
+      "iv": 38.5,
+      "last": 1.34,
+      "bid": 1.32,
+      "ask": 1.36,
+      "in_money": false
+    },
+    {
+      "ticker": "GOOGL",
+      "type": "PUT",
+      "expiry": "2026-12-23",
+      "strike": 280.0,
+      "volume": 1557,
+      "oi": 36,
+      "ratio": 43.25,
+      "iv": 33.6,
+      "last": 0.28,
+      "bid": 0.23,
+      "ask": 0.24,
+      "in_money": false
+    },
+    {
+      "ticker": "AVGO",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 425.0,
+      "volume": 302,
+      "oi": 7,
+      "ratio": 43.14,
+      "iv": 54.5,
+      "last": 0.27,
+      "bid": 0.15,
+      "ask": 0.47,
+      "in_money": false
+    },
+    {
+      "ticker": "META",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 755.0,
+      "volume": 1639,
+      "oi": 39,
+      "ratio": 42.03,
+      "iv": 37.6,
+      "last": 0.48,
+      "bid": 0.47,
+      "ask": 0.5,
+      "in_money": false
+    },
+    {
+      "ticker": "MSFT",
+      "type": "CALL",
+      "expiry": "2026-12-23",
+      "strike": 477.5,
+      "volume": 795,
+      "oi": 19,
+      "ratio": 41.84,
+      "iv": 31.7,
+      "last": 0.2,
+      "bid": 0.12,
+      "ask": 0.2,
+      "in_money": false
+    },
+    {
+      "ticker": "AMZN",
+      "type": "PUT",
+      "expiry": "2026-12-24",
+      "strike": 272.5,
+      "volume": 394,
+      "oi": 10,
+      "ratio": 39.4,
+      "iv": 30.0,
+      "last": 4.3,
+      "bid": 3.2,
+      "ask": 4.6,
+      "in_money": true
     }
   ],
   "earnings": [
     {
       "ticker": "TSM",
       "date": "2027-01-14",
-      "days_away": 24,
+      "days_away": 23,
       "eps_estimate": 5.1641
     },
     {
       "ticker": "ASML",
       "date": "2027-01-27",
-      "days_away": 37,
+      "days_away": 36,
       "eps_estimate": 15.3884
     },
     {
       "ticker": "LRCX",
       "date": "2027-01-27",
-      "days_away": 37,
+      "days_away": 36,
       "eps_estimate": 2.3494
     },
     {
       "ticker": "MSFT",
       "date": "2027-01-27",
-      "days_away": 37,
+      "days_away": 36,
       "eps_estimate": 4.8509
     },
     {
       "ticker": "META",
       "date": "2027-01-27",
-      "days_away": 37,
+      "days_away": 36,
       "eps_estimate": 8.7188
     },
     {
       "ticker": "IBM",
       "date": "2027-01-27",
-      "days_away": 37,
+      "days_away": 36,
       "eps_estimate": 4.6238
     },
     {
       "ticker": "INTC",
       "date": "2027-01-28",
-      "days_away": 38,
+      "days_away": 37,
       "eps_estimate": 0.2489
     },
     {
       "ticker": "PLTR",
       "date": "2027-02-01",
-      "days_away": 42,
+      "days_away": 41,
       "eps_estimate": 0.5229
     },
     {
       "ticker": "AMD",
       "date": "2027-02-02",
-      "days_away": 43,
+      "days_away": 42,
       "eps_estimate": 2.9324
     },
     {
       "ticker": "SMCI",
       "date": "2027-02-02",
-      "days_away": 43,
+      "days_away": 42,
       "eps_estimate": 1.7811
     },
     {
       "ticker": "QCOM",
       "date": "2027-02-03",
-      "days_away": 44,
+      "days_away": 43,
       "eps_estimate": 2.2546
     },
     {
       "ticker": "GOOGL",
       "date": "2027-02-03",
-      "days_away": 44,
+      "days_away": 43,
       "eps_estimate": 3.2487
     },
     {
       "ticker": "AMZN",
       "date": "2027-02-04",
-      "days_away": 45,
+      "days_away": 44,
       "eps_estimate": 2.4911
     },
     {
       "ticker": "AMAT",
       "date": "2027-02-11",
-      "days_away": 52,
+      "days_away": 51,
       "eps_estimate": 4.3682
     },
     {
       "ticker": "NVDA",
       "date": "2027-02-24",
-      "days_away": 65,
+      "days_away": 64,
       "eps_estimate": 2.8671
     },
     {
       "ticker": "IONQ",
       "date": "2027-02-24",
-      "days_away": 65,
+      "days_away": 64,
       "eps_estimate": -0.395
     },
     {
       "ticker": "SOUN",
       "date": "2027-02-25",
-      "days_away": 66,
+      "days_away": 65,
       "eps_estimate": -0.04
     },
     {
       "ticker": "QBTS",
       "date": "2027-02-25",
-      "days_away": 66,
+      "days_away": 65,
       "eps_estimate": -0.0619
     },
     {
       "ticker": "QUBT",
       "date": "2027-03-01",
-      "days_away": 70,
+      "days_away": 69,
       "eps_estimate": -0.0833
     },
     {
       "ticker": "AVGO",
       "date": "2027-03-03",
-      "days_away": 72,
+      "days_away": 71,
       "eps_estimate": 3.8282
     },
     {
       "ticker": "RGTI",
       "date": "2027-03-04",
-      "days_away": 73,
+      "days_away": 72,
       "eps_estimate": -0.055
     },
     {
       "ticker": "ORCL",
       "date": "2027-03-11",
-      "days_away": 80,
-      "eps_estimate": 2.0694
+      "days_away": 79,
+      "eps_estimate": 2.0695
     }
   ],
   "sec_filings": [
@@ -2826,6 +2826,90 @@
   ],
   "news": [
     {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXBtUi1hLUVSLWRORGVTR29IczZFMDlhT1ljSnM0VVNFcFpQUlBMXzA4TXBUaVNzMkxQYm04cFhEX1dMUXpqSGNmRllzQjFLVC1HTjk4dkNkWFBZeHhweWNfUlhUSF9SekJiUU0tak9nck96UGE3VzA1cF9iQlp0bGNyb0QxZ1JPRGVQTklhYWw3OGlPSXB4TVVBOHpNZjdRMzhKZzFoY3Z1bmxsbFIwYW9peWdmUlJMNUk4ajBuTnFaOHc2blRqVENQaTE3eVFRSWJlQnhqc2Y0cFFUT1dLZFNvMXBqZzdSMDlVNktCUlpZdVZvT0xwV0Rn?oc=5",
+      "published": "Thu, 17 Dec 2026 17:52:00 GMT",
+      "summary": "Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Nvidia's Top Chip Supplier Makes Major $22.6 Billion Move - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObEtralJmTURMRHFLejc3RVoxT3hyZ1hFeHV5ZWx0a0ZqN29aQkdVamFhNXBkR2NLdnJfb29fSGxoRWpQQ0pkV2NCcE5aVURsTE8wczB5a3JCNGZrVF9GUFRUZWFmQlZHZzZwTzFuM1Jkc29pejN1ZGJfUWd4cHEtU09FNG9yLU1aVlNSNndvSk9UNWpBYTBOX1FJUTZjUVpMdUJDdHBpakw2WUFyRFhhU1pvLXIzQmM?oc=5",
+      "published": "Thu, 17 Dec 2026 15:51:01 GMT",
+      "summary": "Nvidia's Top Chip Supplier Makes Major $22.6 Billion Move&nbsp;&nbsp;TradingView"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Nvidia\u2019s turmoil is prompting a rotation across chip stocks. Here's what we know - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2YyRTZFMWhVUzZfU0hiQTlZR3U4M3MxbG5Hbk83cHJUYThyWnNYcWY5RlBtcW1jOHpVN1ltbzRsSFlndjhYMXE1TEp1N2RoMU1OYkRESlNpclVST3haa25hQ183bDQ5Y01jTXpFTTFaUDVTSGlkUG9QOXlrX2N0Y1YxUHJ3dVltS2fSAY8BQVVfeXFMTWRwQjNxWEtubmFzbms0UTJNTUZVMi1NNDY3NXJMQWpwNnlDMDluRXZUemNkZE1fS2w0M3hJQS1DVHFTUzA2YVRmM3ZqcHVraTJaVHdZd3hVT1JDd2J6dWNyRnNPR3FmbTRvSnRGRlQ4TEQtSGRnc3QwT0l5NjIyR1BreVQwQzNScC1ZQ2ROWVU?oc=5",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "summary": "Nvidia\u2019s turmoil is prompting a rotation across chip stocks. Here's what we know&nbsp;&nbsp;CNBC"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbk04S2hZZmNzbEVxTWY5ZXh5ay1DX0RNRExSN1l2ZXJYMHNoTy1qcU5oc01OSWpvY0kxLVdrTjkyQVphUnZZdTZ4dFdmRThicUZBUHhhd0FpUEhERTNPYnplSk9meC1Gd0lMcHVlQ0ZpQVNlaUEyNHpJd3pBUk5lanZUWjM1LXVQLUI1M3RqY2d2SGZx?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "summary": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year.&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Nvidia vs. TSMC: Which Business Depends Less on Picking the Winning AI Chip? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVd6NXl0TlQtMXNKRzJtdnNpUTJvaXhEdlNBVlNiMkdyZUowTUkwTFlqMXVld2RRbVBuR0VoeWM3OHVXblFveGkybUR0ZzduUm42MFRsaF80b29MamVzWDh0dXc2Z29MbHEyRzNydE9vSHpqNkc3RlZ1c3NpYk5EZWVyRWplTTJKN3RocnJocjJrS1k1SU5OWUVoaw?oc=5",
+      "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "summary": "Nvidia vs. TSMC: Which Business Depends Less on Picking the Winning AI Chip?&nbsp;&nbsp;Yahoo Finance"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Nvidia NVDA, AMD and TSMC Stock Face New China Export Risks as US Senate Advances Chip Control - FXLeaders",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSWFDMkhHTlA4SG9VcHM3QjdITFNwX2JNdm9qQ3R2bkI5bVlqQ0RJM1VRMVIzcnFWNzhzNE05WjlTLXdadXp5bGtOZndfWHZERTVoWjlXWm5acW1VbWE2MTNENUd1LU94SUFkWmNMbUZlTEJFLUpCVXpDeVlSalN6eGxJVV9ra01IQ2NMVkZycWxvWm5TZGFrZS1SOE9DaDBoczhSM0NCOXRBcWpiVTd3TGpmZ3hnSkVrWmJQemdQT0lNUHgtMVBDLVAtRHdlZWhRbWc?oc=5",
+      "published": "Sun, 20 Dec 2026 23:52:28 GMT",
+      "summary": "Nvidia NVDA, AMD and TSMC Stock Face New China Export Risks as US Senate Advances Chip Control&nbsp;&nbsp;FXLeaders"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "AI boom turns chip packaging into the next battleground for semiconductors - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTRsRWo5SjhUM1lPV19Xc1ZKUjNWWEx1eTFkZEZLYmpjVG1FNFltZDRRdVBwZ3RBVnk0NlQtbDZmaWdmaFhSY0NFT3Rpa2YzZVRzNl8zSHNzcVdhR3RZdEpFeVNkMW93SDFrbTY5SE9NM3NneHpZOFYxN1FGOVU1ekxjSF9aZ2FyZnRXLU5aY2pFT0gtYTVwMEhfUmU2a2lOaURTeURqcDQ0M185ekd4ZWJwVHdiVWEwanduVElR?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "summary": "AI boom turns chip packaging into the next battleground for semiconductors&nbsp;&nbsp;Reuters"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Nvidia, Broadcom, and AMD Investors Need to Have Oct. 15 Circled on Their Calendars - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTU1WlFTNVhRbk0tbWk4UHBmV1FPNG1CN0gxa1o4ZVNINWpSZFZqNWVIUi1XUXVFRmJTdHN6RUMxSU9fLUZNYVBOUXNlNU5SZnFrZjBvczNpNm5FbmhoRWpBZlktdjM2YXVOWnFCYVF1cVhNaUhXd1FSM3dyNTlzOHhMVUhJR194Y0kzVTd6Y25acE03b1dFUWd0al9WbEF6dmxMQnV0dFc5UQ?oc=5",
+      "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "summary": "Nvidia, Broadcom, and AMD Investors Need to Have Oct. 15 Circled on Their Calendars&nbsp;&nbsp;Nasdaq"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Prediction: This AI Chip Stock Will Be the Biggest Winner of 2027 (Hint: It\u2019s Not Nvidia, AMD, or Broadcom) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ1dsUlo3Q2FTM0d3bkJSX0lkSmtqbklsOU9QRVQwM1N2d1VfQzkyN0N0ZUlydDBqMlBnU2RlTkxDOFBvQ0lNWnBoZXBibUFabEEweHRyWmFsbkNyMUJDLVBIcnNnd01nNkFncWR0YzlhQU13TEdCVnRTQXlKNzNRQnZHQ0taWmFJNGs1NVRQLWZiS240eGc4U08tc1d3UlpTQ0dDRm1qNWZ4Mm80bVZGV1VSMUtpS3p6WE1rZmtoYTl1MW1aTTMwQkdIdWVhNmRvQjAwZncyRHFCeU5i?oc=5",
+      "published": "Sat, 03 Oct 2026 07:00:00 GMT",
+      "summary": "Prediction: This AI Chip Stock Will Be the Biggest Winner of 2027 (Hint: It\u2019s Not Nvidia, AMD, or Broadcom)&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0c1cGltSlUySlVYQnE3cFFmdkFGRU9HcjFORFdsMlpSVGtxbFZOQU9mTkdoZWRCcUJrYkVqQzNfTkZqeW8xN1VPSGZ3cDk2UWxZcFZXOW81cWpRaE15QnBlQWlfVTlPd2xNZTRNeFU4emxhb0pfTzFOTTZTMUFrb0k4dTNXOHB0bHJRTmltYUJDSkY4T21nMm1tbXJEMFhJdG93cUh0Sm4wMnAyTkFiNzByV2tzZ0N4LU5iMDdLbVJ3emFjNHlOYV9qUXVUSlZuc2Y0LXRjUDAyaWk2aHJROTFOZ0FZVHo3enNEUzZxMGdWZ2M3bnB0Ng?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "summary": "Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "TSMC chip capacity is \u2018fierce\u2019 battleground for AI customers, amid record quarter - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTFFbGhXV2lUQmRUM2o1WWtweGVWa1VZQThOY3dTaTNkZFppb1I0cGd5eDcxSVpMWVRJVG5IN1JCOGJZQkJOcVIyY09ya0Q0X3FMaFh1dDh0T1lRSTNnNHpCVHhLSWNxMW9XM1RnaVhOV2RJWGJ5UVU4VjdQZFg2X1hOeG10LS15TS1uMzBfWlBoUjdCSVdWQmZvVkFRd9IBowFBVV95cUxPUkZGUlVRSTZaVDQ5OUtSR0MtV1JuN1NKMi0xbXBENDNfaVNucS1SaG92VDFhalBNNlhfS3VBQnlxOG1wS0t3MVNUQ2pmNnVFR2g5dWlQX05kTEFQay03c09NczIyTlplQXpZcmEzWWpsbHBLSDJvZTQxbGIzam9fM1JFT3ZmQWxJZ05hcDkyQzBuMDMzX3E2aDFMM0NCdzBqT1pZ?oc=5",
+      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "summary": "TSMC chip capacity is \u2018fierce\u2019 battleground for AI customers, amid record quarter&nbsp;&nbsp;CNBC"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "Nvidia Chipmaker TSMC Sends $22.6 Billion AI Signal - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlEzeXcyb3JVeGhrZEE0QjdVRWpCbEh1bDFHRk42Slk5NjZPTjM4V0lmVjRCUXM2VUNyTDNzYTlIbnNuLUNFbklGU0tpZkpDS1hyWkoxcVdWLXlkRF9VMmNQUFJlV2NrRFg5dXFOR1F6TGktOG1BdUpFX2JyRUxveEF3MXBWX3hQaThQanlUejNEZnBLWDV5bjdDdUJSWmtBMmdkamNYUnlWNS1SME5Z?oc=5",
+      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "summary": "Nvidia Chipmaker TSMC Sends $22.6 Billion AI Signal&nbsp;&nbsp;TradingView"
+    },
+    {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
       "title": "The Best AI Stocks to Buy Now - Morningstar",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MSWticmVUcmhzVVpBMWg0bFpvRGpXR1FIdzhKMmVOdVVETlV0MzVfemFuMzBwX3Q2Ykh4TFRjakstUDZVX2N6NEpsSWxZZU54bTZnQmNMal9Fdkw3ei04N2htZldJYkhl?oc=5",
@@ -2834,10 +2918,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
-      "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
-      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "summary": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest&nbsp;&nbsp;The Motley Fool"
+      "title": "Follow the Smart Money: 4 AI Stocks Billionaire Dan Loeb Just Bought - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXFBMXZhY01UelhGNUdpVV83SFY3RHFmMTVET3BjdndPcTAwQVFPdDZlNFM0VzFrTDZOOGVqVHFkTVFxTHp3Zmw3YkIyYzhNVm5pbDNhQ3lRd1lMOW05QUtQQUVZVUs1S2xqRlJYaFE3ZF9yTEt2SDlSWWFYUHFYRTB2ZzE2ZFhkM3NaQjNYUlVSTnJ6Q1E3VkNXSEkwYS0tVlhXRThSdkNrd0ZXYWZB?oc=5",
+      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "summary": "Follow the Smart Money: 4 AI Stocks Billionaire Dan Loeb Just Bought&nbsp;&nbsp;The Motley Fool"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
@@ -2869,10 +2953,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
-      "title": "Follow the Smart Money: 4 AI Stocks Billionaire Dan Loeb Just Bought - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXFBMXZhY01UelhGNUdpVV83SFY3RHFmMTVET3BjdndPcTAwQVFPdDZlNFM0VzFrTDZOOGVqVHFkTVFxTHp3Zmw3YkIyYzhNVm5pbDNhQ3lRd1lMOW05QUtQQUVZVUs1S2xqRlJYaFE3ZF9yTEt2SDlSWWFYUHFYRTB2ZzE2ZFhkM3NaQjNYUlVSTnJ6Q1E3VkNXSEkwYS0tVlhXRThSdkNrd0ZXYWZB?oc=5",
-      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "summary": "Follow the Smart Money: 4 AI Stocks Billionaire Dan Loeb Just Bought&nbsp;&nbsp;The Motley Fool"
+      "title": "Alphabet, Amazon, and Meta Will Spend Over $500 Billion on AI in 2026. Nvidia Collects a Huge Share. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQW9pOVZlaUkyMlRlTkk4QldpWkJqMTQxVThLb21EblFOLUVGYUpoWkFCeE51dnpyeVh2U1d6VWFJRDk3UXBHV2VQM3Q1TDdJbzhYTkZqMWpqaDlwNnV4Z2xISlIxVWU1TTU4R3hsdXNqSWcxNXdxeGY0Z1VzQ055cVN0OWNVbm01TTgwTllRckJNQXlJcV81Wg?oc=5",
+      "published": "Sun, 26 Jul 2026 07:00:00 GMT",
+      "summary": "Alphabet, Amazon, and Meta Will Spend Over $500 Billion on AI in 2026. Nvidia Collects a Huge Share.&nbsp;&nbsp;The Motley Fool"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
@@ -2897,10 +2981,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
-      "title": "Alphabet, Amazon, and Meta Will Spend Over $500 Billion on AI in 2026. Nvidia Collects a Huge Share. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQW9pOVZlaUkyMlRlTkk4QldpWkJqMTQxVThLb21EblFOLUVGYUpoWkFCeE51dnpyeVh2U1d6VWFJRDk3UXBHV2VQM3Q1TDdJbzhYTkZqMWpqaDlwNnV4Z2xISlIxVWU1TTU4R3hsdXNqSWcxNXdxeGY0Z1VzQ055cVN0OWNVbm01TTgwTllRckJNQXlJcV81Wg?oc=5",
-      "published": "Sun, 26 Jul 2026 07:00:00 GMT",
-      "summary": "Alphabet, Amazon, and Meta Will Spend Over $500 Billion on AI in 2026. Nvidia Collects a Huge Share.&nbsp;&nbsp;The Motley Fool"
+      "title": "I Own Nvidia, Microsoft, and Meta. Here's What I'm Doing With All 3 Right Now. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVlrdnhnVEF3OWNaMU5VeXNKcUUxaFNCTmd5M0JsRDNUWnlRbFdIeFFic2RzOEZzTzJaY0c0QnNiVUk4VTV4OFA0VHhXNXo0TFh4VXJiMnRQdmNPR0RTdGdsMGtZYUhYNmxtYVRRYkdFaTJVTTdsd0poNUxGWnFKRWcyWkhhX28yemhrT0tlM1Q2bmlSelBtXw?oc=5",
+      "published": "Sun, 29 Mar 2026 07:00:00 GMT",
+      "summary": "I Own Nvidia, Microsoft, and Meta. Here's What I'm Doing With All 3 Right Now.&nbsp;&nbsp;The Motley Fool"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
@@ -2908,6 +2992,90 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0twUGY3VWhQbUpTRXBRZnhFNXR2c0JzUTVrTEtpWDRpNG9rVXk1cXA4ZWtpci1HWWF1NTh0TDN3cEJPVnZ3MThVamE4V1M3WDBhdU8tWlYtOXNzRzJJQTVVTzlUM2F0ekducnp2MXE5Vk1tMmhmR040Z2NRY19ZSkQxaGFzcjhINlh2aUR0dXFBNWVtbEpJX0I0RjZNb0d4b3l4R0tOVQ?oc=5",
       "published": "Wed, 13 May 2026 07:00:00 GMT",
       "summary": "Nvidia Will Soon Make More than Apple and Microsoft Combined&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Best quantum stocks to own: IBM vs. IonQ and the pure-play options - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNlVvYURBcVhBZFdLR1paYkctelAzQXlYYVpnWmhyS1cweXh1UVlNbGhkX1Z6ZGtCd1NKZC0xZUpjcUFzUXRodU12MWp1MmtXTVV4MjI2aFlEbHRXWkpuNmRvczFqSXpWWmx5M2YtVVhoNW5TU2tFR2ViZ0pONkQya2gyTlZKQ0hyRGxwRnVOeE9jTF8yYWVVVkY5RmRvbm9rMFpLNDcxNmJDTFQ3MWRCaXRNWngxYnNBXzFwODJyanBSX2s?oc=5",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "summary": "Best quantum stocks to own: IBM vs. IonQ and the pure-play options&nbsp;&nbsp;Investing.com"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORWoxWng5aE5QUWliVFNERV9ZZFJLaWd2MjNKNVVuVTRIRTVpc0otQW1oQlBzWGF2Qi1TbFViaEVKbkJhb0Y2Zm5yc1VZQ09VaERJSHE3Z0Jib3F1SHRGTWFQaWRwTFVIZjNWNUlmX2VodThzMXZtUE9Wd01WU3lrb0JVUUdYa09sNzFCa0V2aFEtSWJ1YlFMcndndXVZel82b3Znd0lac2NpLWs3bUlTS2pUSGlSVG8wWE56Tw?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "summary": "IBM vs. IonQ: Which Quantum Stock Is the Better Buy During the Encryption Scare?&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdHMwSTI1bGFxcTFKZDB6X3JUbFhacllIM3Z4a3ZlTnR3X3VvSE5mZzh2T3JZOXdiZ3cyRU5xUGhnbURvSGpjNl92b1pXejRTQ0lHd2w0X3FOR284M1h5LVBrZXEtSnN0Mm5IQmM1UmUyQW9tSkZrd0dpMDFKdzBfNUpxM01hZEVQaHVycm9YMi1mUXpwaUJJN1kxUy1MdU1vQVpHeGVNLW5fcElnaDZ5SjAxZVl0Y29xWlFEWG5YUy02TFJRaUs3VTF1VS1rdTVvajF0M2Uxem0tekcyalQ1NWRSZnhMUGQyN3VWZUZYVkhFUWl4?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "summary": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "SA Asks: What's the best-positioned quantum computing stock right now? (IBM) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOVdfaUJwUkxmODZfbnBnaEJzMlllNVJwWFRIeUotMTdGMmZNbVRGWHlNRXVpd3VUQWNaVHNHc250X0tyVk81U19rUERRSXJLSEVCRUxlR0FyRDBRSWpEX2RPNWdrODZLZFlCRDVUNjEtd3lvQkVJeGRzcnhlT1p5SHdTQUhRNzlxcHRaR2lWcldHRXh4bktaVEZCU01wbGVwb0FTWEt3bnY?oc=5",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "summary": "SA Asks: What's the best-positioned quantum computing stock right now? (IBM)&nbsp;&nbsp;Seeking Alpha"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNR3FfWmtMQm1jdElocGdIU29kV1Rtd3F0cGhTeDRIRUlFVjNZZENUZTdzd001a05FRXJuc1I3SWttWHNEYTNnczI4c2tMN25Bb2FqTlRpN2M4eVVpaERNRTNZT1FOTHVzN3g0V01RZ1lfMlp5QWpXRVBVak1SaU5pOFBnaHQ2X2J6WDJ2SG1ZaVJLakk3R2Q5LVE4YkVDS2VObzJhaWFaeGNOTVByZHZ6dTBDZm5aZ1h5SmtUYzF1cmxQejhYMElSa1NIWm1Uc1dxZWs5MGxBUnV3YjFfeWlxY3RwWERtM0NEV2xuMzR4QTRWLWlKdm8yVm93QU1HSURsUlJwbWpyQ3c3WU9BNHBTT2JOWGxQdUh5alNvakRBWjhvQQ?oc=5",
+      "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "summary": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It.&nbsp;&nbsp;The Globe and Mail"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Quantum Computing Stocks in 2027: Beyond IonQ, Rigetti and D-Wave - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1BwaFVCNnR1NndDb1RZOW12OTJEUGQ1aXFxMGV2bmpPcFVSTmpKRy1jdGZiM1ZqZzBUZVItVDZ3Rk4xeDdoLXZlNW0wX0JWRXhPLTJwYVZCb042STRZeXAxdGVPT1JsX0hMc2x0aFN3MllWNUNfaDZrTzhRc1BPVnItbWk5UGpnbXRDdzJQZFNsc3c1ZHg0?oc=5",
+      "published": "Tue, 15 Dec 2026 22:26:22 GMT",
+      "summary": "Quantum Computing Stocks in 2027: Beyond IonQ, Rigetti and D-Wave&nbsp;&nbsp;Coinpaper"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWFGYS04TmxEUlVVZzF6NWR6SnRZU3prblEyd3VDMlRVSEhwY09mQXZRQTdLQzQ3VzhmRjltaDZleE5GSUVTN25wQkxsV1pPWFB3cVdtcW8wRWJRUnN4Yk43S1VZUTBwSUVFT1ZtRTJRbmRzX0VodXUtRzBGM1lUaUlMNFhkZjJiMVRwdlR3WnJaeFVOZjZfNDFZY212bzd2b0FDX015T1FIUTRvTzIyeWRuUV9NbmI1T2JOSmM4RHJrTEtkMTJTbXZvUDlsRU16eWswUUhDNDhGYVROMmFVSzdXYjdQZw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Quantum computing stocks outlook: IonQ, Rigetti, and D-Wave after a brutal selloff - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOE5hazVhdGl2Q0ZjMGh2aDB2TS16NEZ4MXlKVlVGYzNBVUNVRl84SFVfNEwtdlFOdjYzYW9jcDhQa1pSaDVmR3ZUYVdNNS1tSVJJczZiR3pVSzhSZUppb04zU29OdmQzbHZtV240Y0NDdUF1eVJYRTFRTzNMN2dXdGg5ZFNMVkZLQWVBOGZjY3Vtc012UGpnVkFVam9UZmNsc3pXUU00aG02YXAtY2VES1VrTlo4MmlwandaMTJZYzVSa2JCbXJnamVZbnR4ZHRwSTdiUFJ1NA?oc=5",
+      "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+      "summary": "Quantum computing stocks outlook: IonQ, Rigetti, and D-Wave after a brutal selloff&nbsp;&nbsp;Investing.com"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Quantum Computing\u2019s Next Winners May Not Be Quantum Stocks - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTh4eTdhc1VMMDlVUUR0cWU5QjJNV0lCSk44U00yLWx2NExCcDBidkFRXy1VenVwUlJJNW00Mno2Tzc0WV9TSjdrRWhydG1JUmlhZTNkd3lDb295ODVKN2RmTUIzLUZPYzFuU0RDUjJ2RUcwUE91SXR2TEp2dDlyTUVLVlladkkxTG1oeVQxSmR5STA1ZUtDUWVPd2lCVW1SbkI4?oc=5",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "summary": "Quantum Computing\u2019s Next Winners May Not Be Quantum Stocks&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "SA Asks: Is now the time to buy quantum stocks? If so, which ones? (IONQ:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1V4cTdBOXoyMHhVb2ZTdXlQaEhRWmFxZEJfLXFEQjA3YTRjMnZSYTh3OERDb25Tb014QVk0MXNuelctc0ljcjllcnZQaVFIbjBCbGJOcFp4RWRYMk40OWF3cWxJXzRDT2daaWdvajMyNmdzYmVWNlVHVnhFRGc5ZU85bWJQZGNxR3c1Tm83U0J3cXJ1T3NrRkd0RGF4QTBxT1E?oc=5",
+      "published": "Sat, 10 Oct 2026 07:00:00 GMT",
+      "summary": "SA Asks: Is now the time to buy quantum stocks? If so, which ones? (IONQ:NYSE)&nbsp;&nbsp;Seeking Alpha"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "2 Magnificent Quantum Computing Stocks to Buy and Hold for 10 Years - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVlsSVZpeU5hOHlQOU1wOGVVSi1IMWJIZGlmMEZKaXRMdk5tVFVKeGhvNUtXblc1OW9vczBNazhXT2VNc1czOTdGeE1Oa0RHVEZTOXg2ZXJkNkkwaEt1a2ViMWJaOUJ5NGhZczNJZVhQVmtCenFMcUxuQVlPOG5VbG1JcDlUdDVxcVkyQ2RXb1hteUdqZ09z?oc=5",
+      "published": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "summary": "2 Magnificent Quantum Computing Stocks to Buy and Hold for 10 Years&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmhGYzZkaWZnWFpqUlBiUGpWcW0yWVlIX1FIclRoeE9NRS1FdFpGUkNZTVBEOTNaakltOHJWN0hhdmh1aXhCMGNUTXpoZFpBS1BIekhjdWdkU0VMTnE1X2N2SWZ4UmFwLWl4c1VJclpESXAzRUFOYnpDRzc5Y0U2TEZsS3I0X3NadkFLcnFZSHFNTHdaSFRsMDltbVYtZzBOZk9rVXdVUjB2bGlRSHppeU53?oc=5",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "summary": "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?&nbsp;&nbsp;24/7 Wall St."
     }
   ]
 }
