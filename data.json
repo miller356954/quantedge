@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T19:27:20.823906Z",
+  "last_updated": "2026-12-24T23:43:37.857008Z",
   "sectors": {
     "Semiconductors": [
       "NVDA",
@@ -71,8 +71,8 @@
       "price": 141.83,
       "prev_close": 140.88,
       "change_pct": 0.67,
-      "volume": 229798476,
-      "volume_fmt": "229.80M",
+      "volume": 229830110,
+      "volume_fmt": "229.83M",
       "market_cap": 3403920043945,
       "market_cap_fmt": "3.40T",
       "52w_high": 243.37,
@@ -87,8 +87,8 @@
       "price": 481.1,
       "prev_close": 487.2735,
       "change_pct": -1.27,
-      "volume": 29983770,
-      "volume_fmt": "29.98M",
+      "volume": 29985456,
+      "volume_fmt": "29.99M",
       "market_cap": 796252057272,
       "market_cap_fmt": "796.25B",
       "52w_high": 658.52,
@@ -103,7 +103,7 @@
       "price": 57.07,
       "prev_close": 57.91,
       "change_pct": -1.45,
-      "volume": 116986048,
+      "volume": 116992717,
       "volume_fmt": "116.99M",
       "market_cap": 303327048377,
       "market_cap_fmt": "303.33B",
@@ -119,8 +119,8 @@
       "price": 348.11,
       "prev_close": 351.4062,
       "change_pct": -0.94,
-      "volume": 14174498,
-      "volume_fmt": "14.17M",
+      "volume": 14175223,
+      "volume_fmt": "14.18M",
       "market_cap": 1805463037967,
       "market_cap_fmt": "1.81T",
       "52w_high": 487.47,
@@ -151,7 +151,7 @@
       "price": 398.38,
       "prev_close": 400.0,
       "change_pct": -0.41,
-      "volume": 28927037,
+      "volume": 28928615,
       "volume_fmt": "28.93M",
       "market_cap": 1905840502948,
       "market_cap_fmt": "1.91T",
@@ -167,8 +167,8 @@
       "price": 760.19,
       "prev_close": 767.4901,
       "change_pct": -0.95,
-      "volume": 33422368,
-      "volume_fmt": "33.42M",
+      "volume": 33425287,
+      "volume_fmt": "33.43M",
       "market_cap": 859512684984,
       "market_cap_fmt": "859.51B",
       "52w_high": 1255.0,
@@ -199,7 +199,7 @@
       "price": 297.52,
       "prev_close": 303.52,
       "change_pct": -1.98,
-      "volume": 7711581,
+      "volume": 7711948,
       "volume_fmt": "7.71M",
       "market_cap": 234186186276,
       "market_cap_fmt": "234.19B",
@@ -215,7 +215,7 @@
       "price": 179.05,
       "prev_close": 182.9317,
       "change_pct": -2.12,
-      "volume": 12115215,
+      "volume": 12115684,
       "volume_fmt": "12.12M",
       "market_cap": 223664071362,
       "market_cap_fmt": "223.66B",
@@ -231,8 +231,8 @@
       "price": 466.63,
       "prev_close": 461.3,
       "change_pct": 1.16,
-      "volume": 26154798,
-      "volume_fmt": "26.15M",
+      "volume": 26155537,
+      "volume_fmt": "26.16M",
       "market_cap": 3465285200060,
       "market_cap_fmt": "3.47T",
       "52w_high": 559.15,
@@ -247,7 +247,7 @@
       "price": 292.91,
       "prev_close": 289.54,
       "change_pct": 1.16,
-      "volume": 34617107,
+      "volume": 34618671,
       "volume_fmt": "34.62M",
       "market_cap": 3601035585021,
       "market_cap_fmt": "3.60T",
@@ -263,7 +263,7 @@
       "price": 736.89,
       "prev_close": 729.6,
       "change_pct": 1.0,
-      "volume": 18836157,
+      "volume": 18836426,
       "volume_fmt": "18.84M",
       "market_cap": 1883668654368,
       "market_cap_fmt": "1.88T",
@@ -279,7 +279,7 @@
       "price": 274.21,
       "prev_close": 273.4062,
       "change_pct": 0.29,
-      "volume": 43458400,
+      "volume": 43459603,
       "volume_fmt": "43.46M",
       "market_cap": 2965070562490,
       "market_cap_fmt": "2.97T",
@@ -295,7 +295,7 @@
       "price": 120.04,
       "prev_close": 118.66,
       "change_pct": 1.16,
-      "volume": 36639153,
+      "volume": 36640929,
       "volume_fmt": "36.64M",
       "market_cap": 376859220754,
       "market_cap_fmt": "376.86B",
@@ -311,7 +311,7 @@
       "price": 208.16,
       "prev_close": 207.11,
       "change_pct": 0.51,
-      "volume": 22373423,
+      "volume": 22374123,
       "volume_fmt": "22.37M",
       "market_cap": 501561003011,
       "market_cap_fmt": "501.56B",
@@ -327,7 +327,7 @@
       "price": 2.65,
       "prev_close": 2.56,
       "change_pct": 3.52,
-      "volume": 17245031,
+      "volume": 17245959,
       "volume_fmt": "17.25M",
       "market_cap": 1294242580,
       "market_cap_fmt": "1.29B",
@@ -343,7 +343,7 @@
       "price": 27.68,
       "prev_close": 27.46,
       "change_pct": 0.8,
-      "volume": 38477631,
+      "volume": 38479979,
       "volume_fmt": "38.48M",
       "market_cap": 18247413719,
       "market_cap_fmt": "18.25B",
@@ -359,7 +359,7 @@
       "price": 31.02,
       "prev_close": 31.41,
       "change_pct": -1.24,
-      "volume": 26471495,
+      "volume": 26473701,
       "volume_fmt": "26.47M",
       "market_cap": 14358596625,
       "market_cap_fmt": "14.36B",
@@ -375,8 +375,8 @@
       "price": 10.78,
       "prev_close": 10.7378,
       "change_pct": 0.39,
-      "volume": 18614881,
-      "volume_fmt": "18.61M",
+      "volume": 18616918,
+      "volume_fmt": "18.62M",
       "market_cap": 3695200842,
       "market_cap_fmt": "3.70B",
       "52w_high": 28.06,
@@ -391,7 +391,7 @@
       "price": 5.54,
       "prev_close": 5.53,
       "change_pct": 0.18,
-      "volume": 7971385,
+      "volume": 7971601,
       "volume_fmt": "7.97M",
       "market_cap": 1257201930,
       "market_cap_fmt": "1.26B",
@@ -423,8 +423,8 @@
       "price": 9.18,
       "prev_close": 9.06,
       "change_pct": 1.32,
-      "volume": 17822204,
-      "volume_fmt": "17.82M",
+      "volume": 17826176,
+      "volume_fmt": "17.83M",
       "market_cap": 3488978391,
       "market_cap_fmt": "3.49B",
       "52w_high": 32.155,
@@ -455,8 +455,8 @@
       "price": 141.76,
       "prev_close": 143.2395,
       "change_pct": -1.03,
-      "volume": 36205312,
-      "volume_fmt": "36.21M",
+      "volume": 36222821,
+      "volume_fmt": "36.22M",
       "market_cap": 0,
       "market_cap_fmt": "0",
       "52w_high": 218.65,
@@ -471,7 +471,7 @@
       "price": 448.65,
       "prev_close": 452.5,
       "change_pct": -0.85,
-      "volume": 10289871,
+      "volume": 10293109,
       "volume_fmt": "10.29M",
       "market_cap": 0,
       "market_cap_fmt": "0",
@@ -1937,7 +1937,7 @@
       "ticker": "NVDA",
       "date": "2027-02-24",
       "days_away": 62,
-      "eps_estimate": 2.8671
+      "eps_estimate": 2.8721
     },
     {
       "ticker": "IONQ",
@@ -2854,6 +2854,13 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
+      "title": "TSMC Makes the Chips for Both Nvidia and AMD. Here's What a $5,000 Investment Could Be Worth by 2030. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnNUMU9fbmpYMVdJMEFwSlRuc0JkQkhMWFNPaXNfWU5PMXp0WUx3SWY5Q1I2U1ZYUDJwV1BiWUU1STQybFYxdUNMOXR0SjVJcGVuQlBBQ21tT3BZeHFsVk9yQ0paZDdUYnFTREZVODcxam93bkJFQUpuT3haOHFKeFFQbEVxQWI5M2d2UlNYMWgzR29YS2tIUA?oc=5",
+      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "summary": "TSMC Makes the Chips for Both Nvidia and AMD. Here's What a $5,000 Investment Could Be Worth by 2030.&nbsp;&nbsp;Yahoo Finance"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
       "title": "Nvidia\u2019s turmoil is prompting a rotation across chip stocks. Here's what we know - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2YyRTZFMWhVUzZfU0hiQTlZR3U4M3MxbG5Hbk83cHJUYThyWnNYcWY5RlBtcW1jOHpVN1ltbzRsSFlndjhYMXE1TEp1N2RoMU1OYkRESlNpclVST3haa25hQ183bDQ5Y01jTXpFTTFaUDVTSGlkUG9QOXlrX2N0Y1YxUHJ3dVltS2fSAY8BQVVfeXFMTWRwQjNxWEtubmFzbms0UTJNTUZVMi1NNDY3NXJMQWpwNnlDMDluRXZUemNkZE1fS2w0M3hJQS1DVHFTUzA2YVRmM3ZqcHVraTJaVHdZd3hVT1JDd2J6dWNyRnNPR3FmbTRvSnRGRlQ4TEQtSGRnc3QwT0l5NjIyR1BreVQwQzNScC1ZQ2ROWVU?oc=5",
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -2868,10 +2875,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "Nvidia, Chip Stocks Poised to Rebound in Today's Trading as Trump Questions Chip Export Bill - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa24wRlVRdTdvTWlaSkpmUHRCQUZJb3RGTGNqdUlZZldKM1FhYmcxdU10bnNFSXFKa0RGcmFwazBBOXJ0N182VTZFdVdBMGxSamZxZVBFSjlRMlAwa0FSMWRVam52dE04aDJEdVZINk4yUUQwTkpGQVY5NjVhMjdRZldXNmNZaF8xNjVHTUtUVkhPQ1h2NENXejFHSmMzLUtfYjFVMy1mTlNtbEVpM3VMOXhDeTdvb1hmWHUwVmpnbEN5bVVFdUcxVWFUaw?oc=5",
-      "published": "Wed, 23 Dec 2026 09:15:31 GMT",
-      "summary": "Nvidia, Chip Stocks Poised to Rebound in Today's Trading as Trump Questions Chip Export Bill&nbsp;&nbsp;TradingKey"
+      "title": "House Passes Chip Control Bill; Nvidia and AMD Fall 5%, TSMC and Broadcom Drop Over 3% - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFFjeWZ4UGJZM1BQd1JKTEc0T1BSREJSNUJmek5wNW4yckFJa093Z1EzamxvNlBLcmZHVTJSVVk4dHltVnE0Tnlvb1RJQXZpbGZxeWlYN3FrczFGSElqd01hQVFuYko2TDViMExqcXgzUVFDN3ZkOGgzUzdWMWVKZ0JCYklTVjZtbTZGZmRwdUdnVkNVNENnUjZGUW9NLXdrWlBiRUxMenBVZWVobXc4YWdHTjlRdzBK?oc=5",
+      "published": "Tue, 22 Dec 2026 08:41:27 GMT",
+      "summary": "House Passes Chip Control Bill; Nvidia and AMD Fall 5%, TSMC and Broadcom Drop Over 3%&nbsp;&nbsp;TradingKey"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
@@ -2889,13 +2896,6 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "summary": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.&nbsp;&nbsp;The Motley Fool"
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Semiconductors",
       "title": "Nvidia vs. TSMC: Which Business Depends Less on Picking the Winning AI Chip? - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTVd6NXl0TlQtMXNKRzJtdnNpUTJvaXhEdlNBVlNiMkdyZUowTUkwTFlqMXVld2RRbVBuR0VoeWM3OHVXblFveGkybUR0ZzduUm42MFRsaF80b29MamVzWDh0dXc2Z29MbHEyRzNydE9vSHpqNkc3RlZ1c3NpYk5EZWVyRWplTTJKN3RocnJocjJrS1k1SU5OWUVoaw?oc=5",
       "published": "Mon, 19 Oct 2026 07:00:00 GMT",
@@ -2903,17 +2903,17 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "House Passes Chip Control Bill; Nvidia and AMD Fall 5%, TSMC and Broadcom Drop Over 3% - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFFjeWZ4UGJZM1BQd1JKTEc0T1BSREJSNUJmek5wNW4yckFJa093Z1EzamxvNlBLcmZHVTJSVVk4dHltVnE0Tnlvb1RJQXZpbGZxeWlYN3FrczFGSElqd01hQVFuYko2TDViMExqcXgzUVFDN3ZkOGgzUzdWMWVKZ0JCYklTVjZtbTZGZmRwdUdnVkNVNENnUjZGUW9NLXdrWlBiRUxMenBVZWVobXc4YWdHTjlRdzBK?oc=5",
-      "published": "Tue, 22 Dec 2026 08:41:27 GMT",
-      "summary": "House Passes Chip Control Bill; Nvidia and AMD Fall 5%, TSMC and Broadcom Drop Over 3%&nbsp;&nbsp;TradingKey"
+      "title": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbk04S2hZZmNzbEVxTWY5ZXh5ay1DX0RNRExSN1l2ZXJYMHNoTy1qcU5oc01OSWpvY0kxLVdrTjkyQVphUnZZdTZ4dFdmRThicUZBUHhhd0FpUEhERTNPYnplSk9meC1Gd0lMcHVlQ0ZpQVNlaUEyNHpJd3pBUk5lanZUWjM1LXVQLUI1M3RqY2d2SGZx?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "summary": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year.&nbsp;&nbsp;The Motley Fool"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Semiconductors",
-      "title": "TSMC chip capacity is \u2018fierce\u2019 battleground for AI customers, amid record quarter - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTFFbGhXV2lUQmRUM2o1WWtweGVWa1VZQThOY3dTaTNkZFppb1I0cGd5eDcxSVpMWVRJVG5IN1JCOGJZQkJOcVIyY09ya0Q0X3FMaFh1dDh0T1lRSTNnNHpCVHhLSWNxMW9XM1RnaVhOV2RJWGJ5UVU4VjdQZFg2X1hOeG10LS15TS1uMzBfWlBoUjdCSVdWQmZvVkFRd9IBowFBVV95cUxPUkZGUlVRSTZaVDQ5OUtSR0MtV1JuN1NKMi0xbXBENDNfaVNucS1SaG92VDFhalBNNlhfS3VBQnlxOG1wS0t3MVNUQ2pmNnVFR2g5dWlQX05kTEFQay03c09NczIyTlplQXpZcmEzWWpsbHBLSDJvZTQxbGIzam9fM1JFT3ZmQWxJZ05hcDkyQzBuMDMzX3E2aDFMM0NCdzBqT1pZ?oc=5",
-      "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "summary": "TSMC chip capacity is \u2018fierce\u2019 battleground for AI customers, amid record quarter&nbsp;&nbsp;CNBC"
+      "title": "Nvidia, Chip Stocks Poised to Rebound in Today's Trading as Trump Questions Chip Export Bill - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa24wRlVRdTdvTWlaSkpmUHRCQUZJb3RGTGNqdUlZZldKM1FhYmcxdU10bnNFSXFKa0RGcmFwazBBOXJ0N182VTZFdVdBMGxSamZxZVBFSjlRMlAwa0FSMWRVam52dE04aDJEdVZINk4yUUQwTkpGQVY5NjVhMjdRZldXNmNZaF8xNjVHTUtUVkhPQ1h2NENXejFHSmMzLUtfYjFVMy1mTlNtbEVpM3VMOXhDeTdvb1hmWHUwVmpnbEN5bVVFdUcxVWFUaw?oc=5",
+      "published": "Wed, 23 Dec 2026 09:15:31 GMT",
+      "summary": "Nvidia, Chip Stocks Poised to Rebound in Today's Trading as Trump Questions Chip Export Bill&nbsp;&nbsp;TradingKey"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
@@ -2931,17 +2931,17 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
-      "title": "3 Cheap Artificial Intelligence Stocks to Buy Right Now - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQl9UVUpiOFgxTWhIdEx4bWl6RnFtS0dkeXR3bFpWdXp3N05pRVI2TXlZRjFjbWFSbGswQUtpUnBVZlRYVDJ1NUN6anpwbDQzUUZVbTBLZ3JCd1JVTXlhUzhTbjMxUk5lVXhpbnZQNEtNNWdNa1I0RjdXLTlqckRKdmNNV0ZpQ3ZZQ2xvU1p0N2tpUzZFU2xkQ1ZpYWJLZWRFX0VPLTRR?oc=5",
-      "published": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "summary": "3 Cheap Artificial Intelligence Stocks to Buy Right Now&nbsp;&nbsp;Yahoo Finance"
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 AI Investing",
       "title": "Jensen Huang Just Revealed Nvidia\u2019s Real Endgame - And the Risk It Creates for U.S. AI Leadership - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclhSV2xpRTlvSUtnbFo3d2JMV1RWOUsxNV80Z1JMSnF1eUtSUWgwVE1ZSE1jQk9Ga2Y3RmkybVVwV01MWFM3MmFDM2hxODdpZ2JrMHhPT2FGQk5ZV3VaTVZIY0NfdlVCbHRmRHRsOGJoeWRfdWJiQ2Zia1p4SmZya1dGcy0wVjR2ODVSa3pQNXBaWWFHNFlHZEZpVkIzNDg1WUI0bXI2bXEwVzd2VDlrRjg0X1lna0x0Z1JoTWxON05RaWozNEM4d0xtT0pLTjVGVTN3?oc=5",
       "published": "Fri, 24 Jul 2026 07:00:00 GMT",
       "summary": "Jensen Huang Just Revealed Nvidia\u2019s Real Endgame - And the Risk It Creates for U.S. AI Leadership&nbsp;&nbsp;24/7 Wall St."
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 AI Investing",
+      "title": "3 Cheap Artificial Intelligence Stocks to Buy Right Now - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQl9UVUpiOFgxTWhIdEx4bWl6RnFtS0dkeXR3bFpWdXp3N05pRVI2TXlZRjFjbWFSbGswQUtpUnBVZlRYVDJ1NUN6anpwbDQzUUZVbTBLZ3JCd1JVTXlhUzhTbjMxUk5lVXhpbnZQNEtNNWdNa1I0RjdXLTlqckRKdmNNV0ZpQ3ZZQ2xvU1p0N2tpUzZFU2xkQ1ZpYWJLZWRFX0VPLTRR?oc=5",
+      "published": "Mon, 22 Jun 2026 07:00:00 GMT",
+      "summary": "3 Cheap Artificial Intelligence Stocks to Buy Right Now&nbsp;&nbsp;Yahoo Finance"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
@@ -3022,17 +3022,17 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdHMwSTI1bGFxcTFKZDB6X3JUbFhacllIM3Z4a3ZlTnR3X3VvSE5mZzh2T3JZOXdiZ3cyRU5xUGhnbURvSGpjNl92b1pXejRTQ0lHd2w0X3FOR284M1h5LVBrZXEtSnN0Mm5IQmM1UmUyQW9tSkZrd0dpMDFKdzBfNUpxM01hZEVQaHVycm9YMi1mUXpwaUJJN1kxUy1MdU1vQVpHeGVNLW5fcElnaDZ5SjAxZVl0Y29xWlFEWG5YUy02TFJRaUs3VTF1VS1rdTVvajF0M2Uxem0tekcyalQ1NWRSZnhMUGQyN3VWZUZYVkhFUWl4?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "summary": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream&nbsp;&nbsp;24/7 Wall St."
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
       "title": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It. - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNR3FfWmtMQm1jdElocGdIU29kV1Rtd3F0cGhTeDRIRUlFVjNZZENUZTdzd001a05FRXJuc1I3SWttWHNEYTNnczI4c2tMN25Bb2FqTlRpN2M4eVVpaERNRTNZT1FOTHVzN3g0V01RZ1lfMlp5QWpXRVBVak1SaU5pOFBnaHQ2X2J6WDJ2SG1ZaVJLakk3R2Q5LVE4YkVDS2VObzJhaWFaeGNOTVByZHZ6dTBDZm5aZ1h5SmtUYzF1cmxQejhYMElSa1NIWm1Uc1dxZWs5MGxBUnV3YjFfeWlxY3RwWERtM0NEV2xuMzR4QTRWLWlKdm8yVm93QU1HSURsUlJwbWpyQ3c3WU9BNHBTT2JOWGxQdUh5alNvakRBWjhvQQ?oc=5",
       "published": "Sat, 12 Dec 2026 08:00:00 GMT",
       "summary": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It.&nbsp;&nbsp;The Globe and Mail"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "Quantum Computing\u2019s Next Winners May Not Be Quantum Stocks - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTh4eTdhc1VMMDlVUUR0cWU5QjJNV0lCSk44U00yLWx2NExCcDBidkFRXy1VenVwUlJJNW00Mno2Tzc0WV9TSjdrRWhydG1JUmlhZTNkd3lDb295ODVKN2RmTUIzLUZPYzFuU0RDUjJ2RUcwUE91SXR2TEp2dDlyTUVLVlladkkxTG1oeVQxSmR5STA1ZUtDUWVPd2lCVW1SbkI4?oc=5",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "summary": "Quantum Computing\u2019s Next Winners May Not Be Quantum Stocks&nbsp;&nbsp;24/7 Wall St."
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
@@ -3057,10 +3057,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "Quantum Computing\u2019s Next Winners May Not Be Quantum Stocks - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTh4eTdhc1VMMDlVUUR0cWU5QjJNV0lCSk44U00yLWx2NExCcDBidkFRXy1VenVwUlJJNW00Mno2Tzc0WV9TSjdrRWhydG1JUmlhZTNkd3lDb295ODVKN2RmTUIzLUZPYzFuU0RDUjJ2RUcwUE91SXR2TEp2dDlyTUVLVlladkkxTG1oeVQxSmR5STA1ZUtDUWVPd2lCVW1SbkI4?oc=5",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "summary": "Quantum Computing\u2019s Next Winners May Not Be Quantum Stocks&nbsp;&nbsp;24/7 Wall St."
+      "title": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdHMwSTI1bGFxcTFKZDB6X3JUbFhacllIM3Z4a3ZlTnR3X3VvSE5mZzh2T3JZOXdiZ3cyRU5xUGhnbURvSGpjNl92b1pXejRTQ0lHd2w0X3FOR284M1h5LVBrZXEtSnN0Mm5IQmM1UmUyQW9tSkZrd0dpMDFKdzBfNUpxM01hZEVQaHVycm9YMi1mUXpwaUJJN1kxUy1MdU1vQVpHeGVNLW5fcElnaDZ5SjAxZVl0Y29xWlFEWG5YUy02TFJRaUs3VTF1VS1rdTVvajF0M2Uxem0tekcyalQ1NWRSZnhMUGQyN3VWZUZYVkhFUWl4?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "summary": "IonQ Falls 4% and Is Down 17% in a Week Despite a New Buy Rating From Canaccord and IBM's Push to Make Quantum Mainstream&nbsp;&nbsp;24/7 Wall St."
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
