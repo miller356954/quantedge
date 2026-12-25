@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T19:14:51.736976Z",
+  "last_updated": "2026-12-25T23:28:21.017916Z",
   "sectors": {
     "Semiconductors": [
       "NVDA",
@@ -93,7 +93,7 @@
       "market_cap_fmt": "796.25B",
       "52w_high": 658.52,
       "52w_low": 188.22,
-      "pe_ratio": 27.3257,
+      "pe_ratio": 27.2723,
       "iv": 33.3,
       "beta": 2.573
     },
@@ -141,7 +141,7 @@
       "market_cap_fmt": "518.21B",
       "52w_high": 1999.96,
       "52w_low": 1061.0699,
-      "pe_ratio": 20.9871,
+      "pe_ratio": 21.0038,
       "iv": 36.1,
       "beta": 1.367
     },
@@ -221,7 +221,7 @@
       "market_cap_fmt": "223.66B",
       "52w_high": 438.5,
       "52w_low": 170.76,
-      "pe_ratio": 14.615,
+      "pe_ratio": 14.5896,
       "iv": 51.5,
       "beta": 2.052
     },
@@ -237,7 +237,7 @@
       "market_cap_fmt": "3.47T",
       "52w_high": 559.15,
       "52w_low": 349.2,
-      "pe_ratio": 19.2601,
+      "pe_ratio": 19.2792,
       "iv": 14.5,
       "beta": 1.057
     },
@@ -269,7 +269,7 @@
       "market_cap_fmt": "1.88T",
       "52w_high": 779.82,
       "52w_low": 520.26,
-      "pe_ratio": 20.724,
+      "pe_ratio": 20.7236,
       "iv": 18.5,
       "beta": 1.258
     },
@@ -317,7 +317,7 @@
       "market_cap_fmt": "501.56B",
       "52w_high": 212.94,
       "52w_low": 106.37,
-      "pe_ratio": 81.795,
+      "pe_ratio": 81.1176,
       "iv": 33.6,
       "beta": 1.637
     },
@@ -477,7 +477,7 @@
       "market_cap_fmt": "0",
       "52w_high": 671.83,
       "52w_low": 359.86,
-      "pe_ratio": 24.2233,
+      "pe_ratio": 29.1708,
       "iv": 28.9,
       "beta": null
     },
@@ -493,7 +493,7 @@
       "market_cap_fmt": "0",
       "52w_high": 70.26,
       "52w_low": 44.46,
-      "pe_ratio": 23.5093,
+      "pe_ratio": 21.0138,
       "iv": 26.2,
       "beta": null
     },
@@ -509,7 +509,7 @@
       "market_cap_fmt": "0",
       "52w_high": 170.0,
       "52w_low": 101.41,
-      "pe_ratio": 23.7744,
+      "pe_ratio": 21.7124,
       "iv": 40.1,
       "beta": null
     }
@@ -559,10 +559,10 @@
       "ticker": "ASML",
       "expiry": "2026-12-31",
       "call_vol": 1943,
-      "put_vol": 1798,
+      "put_vol": 1800,
       "call_oi": 3788,
       "put_oi": 3106,
-      "pcr": 0.925,
+      "pcr": 0.926,
       "iv": 36.1
     },
     {
@@ -751,7 +751,7 @@
       "call_vol": 720,
       "put_vol": 206,
       "call_oi": 8637,
-      "put_oi": 4196,
+      "put_oi": 4212,
       "pcr": 0.286,
       "iv": 123.8
     },
@@ -2931,6 +2931,13 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
+      "title": "Why Meta, Microsoft, and Nvidia are championing open-weight AI - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlVieEtIam5KZFpuMUtFWGgxdGxuSndVdDREVDBlY1VBV2tFQkpsQVE2MWxxVlR5YjFETE5uU2ZSWFB5MEY3eTBheDV5ZHJQU2RzT2pHbk1aMkdqZFJBYnJ1QUFjTGlTSVRtejhLTUNBTDhUVllpR0NReGM2SUVwY005NFR5eTc0S2E5VVFDYnJLY0E2QXA3bkU5QU5sa3dWQThyNFlrMDJ0dkM5UHNSUF9MZF9PZkE?oc=5",
+      "published": "Fri, 24 Jul 2026 07:00:00 GMT",
+      "summary": "Why Meta, Microsoft, and Nvidia are championing open-weight AI&nbsp;&nbsp;Investing.com"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 AI Investing",
       "title": "Dan Ives Sees Cash Flow Rebound In MSFT, META, GOOGL, AMZN: Says AI Bubble Fears Thrown Out The Window - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFlia2lnbVJ2YXJLWjVvVTZyVklqZ3liTjlBUXBvNFRuZHNkTmtWZGIxM0VYRVotUVlaSV9mdDV1aUh6RHJXUzJ0eWR1VFY3RThLUC01ajdWSHBaVWZYY1FmaE1ock8yOWFLbWRtQWtvSzlUMDF1eUVoa2dlUVlxd2hScGhma1dwNEd2bk9Zbmg?oc=5",
       "published": "Thu, 05 Nov 2026 08:00:00 GMT",
@@ -2987,13 +2994,6 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 AI Investing",
-      "title": "Michael Burry Sounds the Alarm Again: AI Is a Circular Financing Web With Nvidia In the Middle - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMDlfYWlNWjFfdFMtUjNtNFJsOWNfaEN2V3puV1ctS18xYllGaGVLREs3RmxSLTVuNU5DLXJCQWhvbW15SUE0dzVnZm16OVpMdTJtVDRqN1dVRFFvTzVwOFhCcV9LTnJTR09yV1Bucmw0X0JMRElqUlQ4RjRFNmwyQ2VfS3Jjd3lFaE9yNlpvLXBvZjlxV0RYQmxOYWZlS3BldmxsMmFoREtaS25ZNi1sOW5qcXBISXNoNUFoOWFOR1RzMVpZODhrM283TFdOQUI0Y3NZ?oc=5",
-      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "summary": "Michael Burry Sounds the Alarm Again: AI Is a Circular Financing Web With Nvidia In the Middle&nbsp;&nbsp;24/7 Wall St."
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 AI Investing",
       "title": "2 Bargain Artificial Intelligence (AI) Stocks to Buy Now Down Around 25% From Their All-Time Highs - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFRiRC15TFY4QVNIQUdZOWR3RFVmcDZwdWpIWGhDWTFMR0otcWI1QW5ZbjI4WVdleGF2cUdNbEt1bHVITnlia05QeGx5RS12VWRncjB5bjFqTzMybXBDMUNuN2x0V3pKYnRzYjVBRFk2WHpEUzF1UWFvV3loc2M1WU04QzRnV1prOVBiQkl1cTZfblA4RDJ5Tg?oc=5",
       "published": "Wed, 10 Jun 2026 07:00:00 GMT",
@@ -3029,6 +3029,13 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
+      "title": "2 Magnificent Quantum Computing Stocks to Buy and Hold for 10 Years - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVlsSVZpeU5hOHlQOU1wOGVVSi1IMWJIZGlmMEZKaXRMdk5tVFVKeGhvNUtXblc1OW9vczBNazhXT2VNc1czOTdGeE1Oa0RHVEZTOXg2ZXJkNkkwaEt1a2ViMWJaOUJ5NGhZczNJZVhQVmtCenFMcUxuQVlPOG5VbG1JcDlUdDVxcVkyQ2RXb1hteUdqZ09z?oc=5",
+      "published": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "summary": "2 Magnificent Quantum Computing Stocks to Buy and Hold for 10 Years&nbsp;&nbsp;The Motley Fool"
+    },
+    {
+      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
       "title": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It. - The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNR3FfWmtMQm1jdElocGdIU29kV1Rtd3F0cGhTeDRIRUlFVjNZZENUZTdzd001a05FRXJuc1I3SWttWHNEYTNnczI4c2tMN25Bb2FqTlRpN2M4eVVpaERNRTNZT1FOTHVzN3g0V01RZ1lfMlp5QWpXRVBVak1SaU5pOFBnaHQ2X2J6WDJ2SG1ZaVJLakk3R2Q5LVE4YkVDS2VObzJhaWFaeGNOTVByZHZ6dTBDZm5aZ1h5SmtUYzF1cmxQejhYMElSa1NIWm1Uc1dxZWs5MGxBUnV3YjFfeWlxY3RwWERtM0NEV2xuMzR4QTRWLWlKdm8yVm93QU1HSURsUlJwbWpyQ3c3WU9BNHBTT2JOWGxQdUh5alNvakRBWjhvQQ?oc=5",
       "published": "Sat, 12 Dec 2026 08:00:00 GMT",
@@ -3043,10 +3050,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "Should You Buy These 4 Quantum Computing Stocks Before 2027? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3poX0ZsQzJoeWQxbS1XYmZ0eW5UekEwR0g5N1VFaEpzV1dPb0Y1b09LNl9yX2xYbUtZaS1fT1c1S292RW9wZ2l5ZXZ0b1hOUjhBNUltODdPZUdmUmwyOTZGRGlYYVV2c0oyM2pqbWJBZXEtUkExVmlaOFZBenhQN3BIcXYzSG92RlNweGVVMWZLWkx5QWVsMQ?oc=5",
-      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "summary": "Should You Buy These 4 Quantum Computing Stocks Before 2027?&nbsp;&nbsp;The Motley Fool"
+      "title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWFGYS04TmxEUlVVZzF6NWR6SnRZU3prblEyd3VDMlRVSEhwY09mQXZRQTdLQzQ3VzhmRjltaDZleE5GSUVTN25wQkxsV1pPWFB3cVdtcW8wRWJRUnN4Yk43S1VZUTBwSUVFT1ZtRTJRbmRzX0VodXUtRzBGM1lUaUlMNFhkZjJiMVRwdlR3WnJaeFVOZjZfNDFZY212bzd2b0FDX015T1FIUTRvTzIyeWRuUV9NbmI1T2JOSmM4RHJrTEtkMTJTbXZvUDlsRU16eWswUUhDNDhGYVROMmFVSzdXYjdQZw?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One&nbsp;&nbsp;The Motley Fool"
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
@@ -3071,17 +3078,10 @@
     },
     {
       "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "2 Magnificent Quantum Computing Stocks to Buy and Hold for 10 Years - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVlsSVZpeU5hOHlQOU1wOGVVSi1IMWJIZGlmMEZKaXRMdk5tVFVKeGhvNUtXblc1OW9vczBNazhXT2VNc1czOTdGeE1Oa0RHVEZTOXg2ZXJkNkkwaEt1a2ViMWJaOUJ5NGhZczNJZVhQVmtCenFMcUxuQVlPOG5VbG1JcDlUdDVxcVkyQ2RXb1hteUdqZ09z?oc=5",
-      "published": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "summary": "2 Magnificent Quantum Computing Stocks to Buy and Hold for 10 Years&nbsp;&nbsp;The Motley Fool"
-    },
-    {
-      "source": "Google News \u00e2\u0080\u0093 Quantum Computing",
-      "title": "IBM Has Jumped 16% in a Week as RBC and BofA Lift Targets to $300 Ahead of Thursday's Quantum Day. Can the Stock Reach $350 by 2027? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVHlGYlhxYk91eWtjSDdFYVhLR2U3N3BqSUE3U1lGYVAyZzJIMUVXSkRkN2FGMnJJeGFrNW1PcXRTVkdLLTVvN1pFQzl2YkRyTDJuNFhKM2Joc2h6Sm9DNmRSaERwY2tnZ29vcUpDS0t6Y3B5Rjk1aEwzZHRYTmlMWmktZWxveGVTWTJDazg0YnpxVUlvSllnb2NXdm1FcXVRMm0yTzVXUW1NZTlkTm9KZmFVTXdoVVQwcG1OQlJTdjAwS0FOcEdwWGJCVkc2TmNwRXk1Z0x5OHQwMXhPS1BQdmEtbGM2UnlPMFMwSk5fZEUtSENyOG9yTmhzbWRHQmc?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "summary": "IBM Has Jumped 16% in a Week as RBC and BofA Lift Targets to $300 Ahead of Thursday's Quantum Day. Can the Stock Reach $350 by 2027?&nbsp;&nbsp;24/7 Wall St."
+      "title": "Uncle Sam Is Buying Into Quantum Computing Stocks. Should You? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlFfVkVzSG1OeEVxN2ZKclZqV1ZyelJmWkgtTWpCV1I4S3NtOS1YcV9IWHNQYUhPSnF1SzhRa0ZHNGd1b2MwQklaMzI0TldOMTY1QjJnSlg1MWtRRTNva0pZRFY0b2dncDVRb0p5RFZlWEVWMUZsU0wyeUstNVhYOF8xbFZIQlhxX212dkFBeDU2a1BiUDZYV2ZJYjVZVURH?oc=5",
+      "published": "Mon, 01 Jun 2026 07:00:00 GMT",
+      "summary": "Uncle Sam Is Buying Into Quantum Computing Stocks. Should You?&nbsp;&nbsp;Yahoo Finance"
     }
   ]
 }
